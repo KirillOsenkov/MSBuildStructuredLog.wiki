@@ -2,7 +2,7 @@
  * [https://msdn.microsoft.com/en-us/library/dd637714.aspx](https://msdn.microsoft.com/en-us/library/dd637714.aspx)
 
 #Tips & Tricks
- * [MSBuild Tips and Tricks](MSBuild Tips and Tricks)
+ * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
 
 #Tools
  * MSBuildExtensionPack
