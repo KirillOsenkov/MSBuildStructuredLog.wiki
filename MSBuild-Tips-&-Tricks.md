@@ -4,4 +4,5 @@ Example:
 ```
 msbuild MyProject.csproj /pp:inlined.proj
 ```
-
+#MSBuild.exe /m
+Parallel build. Many people still don't know that they can significantly speed up their builds by passing /m to MSBuild.exe.
