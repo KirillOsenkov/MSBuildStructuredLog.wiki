@@ -1,3 +1,6 @@
+#Concepts
+ * [https://msdn.microsoft.com/en-us/library/dd637714.aspx](https://msdn.microsoft.com/en-us/library/dd637714.aspx)
+
 #Tools
  * MSBuildExtensionPack
    * [http://www.msbuildextensionpack.com](http://www.msbuildextensionpack.com)
@@ -5,3 +8,9 @@
  * MSBuildExplorer
    * [http://msbuildexplorer.com](http://msbuildexplorer.com)
    * [https://github.com/mikefourie/MSBuildExplorer](https://github.com/mikefourie/MSBuildExplorer)
+ * MSBuildDumper
+   * [https://github.com/KirillOsenkov/MSBuildTools](https://github.com/KirillOsenkov/MSBuildTools) - install from Chocolatey `cinst MSBuildDumper` - very quick tool to dump properties and items of a project
+
+#Books
+ * [Inside the Microsoft Build Engine: Using MSBuild and Team Foundation Build (2nd Edition) by Sayed Hashimi, William Bartholomew](http://www.amazon.com/Inside-Microsoft-Build-Engine-Foundation/dp/0735645248)
+ * [MSBuild Trickery: 99 Ways to Bend the Build Engine to Your Will, by Brian Kretzler](http://www.amazon.com/MSBuild-Trickery-Ways-Build-Engine/dp/061550907X)
