@@ -1,5 +1,6 @@
 #Concepts
  * [https://msdn.microsoft.com/en-us/library/dd637714.aspx](https://msdn.microsoft.com/en-us/library/dd637714.aspx)
+ * [MSBuild Reserved and Well-Known Properties](https://msdn.microsoft.com/en-us/library/ms164309.aspx)
 
 #Tips & Tricks
  * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
