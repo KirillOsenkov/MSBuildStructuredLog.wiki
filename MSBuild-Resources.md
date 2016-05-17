@@ -12,6 +12,8 @@
  * MSBuildExplorer
    * [http://msbuildexplorer.com](http://msbuildexplorer.com)
    * [https://github.com/mikefourie/MSBuildExplorer](https://github.com/mikefourie/MSBuildExplorer)
+ * MSBuild Sidekick
+   * [http://attrice.info/msbuild](http://attrice.info/msbuild)
  * MSBuildDumper
    * [https://github.com/KirillOsenkov/MSBuildTools](https://github.com/KirillOsenkov/MSBuildTools) - install from Chocolatey `cinst MSBuildDumper` - very quick tool to dump properties and items of a project
 
