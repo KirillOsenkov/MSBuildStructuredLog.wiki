@@ -12,3 +12,4 @@ Parallel build. Many people still don't know that they can significantly speed u
  * MSBUILDLOGTASKINPUTS - log task inputs.
  * MSBUILDEMITSOLUTION - save the generated .proj file for the .sln that is used to build the solution.
  * MSBUILDENABLEALLPROPERTYFUNCTIONS - enable additional property functions.
+ * MSBUILDLOGCODETASKFACTORYOUTPUT - dump generated code for task to a <GUID>.txt file in the TEMP directory
