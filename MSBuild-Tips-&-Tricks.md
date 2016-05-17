@@ -9,3 +9,4 @@ Parallel build. Many people still don't know that they can significantly speed u
 
 #EnvironmentVariables
  * MSBUILDTARGETOUTPUTLOGGING - set this to enable printing all target outputs to the log.
+ * MSBUILDLOGTASKINPUTS - log task inputs.
