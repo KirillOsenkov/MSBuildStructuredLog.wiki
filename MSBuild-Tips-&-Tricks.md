@@ -1,0 +1,7 @@
+#MSBuild.exe /pp
+MSBuild preprocessor. Pass /pp to the command line to create a single huge XML project file with all project imports inlined in the correct order. This is useful to investigate the ordering of evaluation and execution.
+Example:
+```
+msbuild MyProject.csproj /pp:inlined.proj
+```
+
