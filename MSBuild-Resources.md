@@ -6,6 +6,8 @@
  * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
 
 #Tools
+ * MSBuildStructuredLog
+   * [https://github.com/KirillOsenkov/MSBuildStructuredLog](https://github.com/KirillOsenkov/MSBuildStructuredLog)
  * MSBuildExtensionPack
    * [http://www.msbuildextensionpack.com](http://www.msbuildextensionpack.com)
    * [https://github.com/mikefourie/MSBuildExtensionPack](https://github.com/mikefourie/MSBuildExtensionPack)
