@@ -24,3 +24,4 @@
 #Blogs
  * [https://blogs.msdn.microsoft.com/msbuild](https://blogs.msdn.microsoft.com/msbuild)
  * [Sayed Hashimi's blog http://sedodream.com](http://sedodream.com)
+ * [Mike Fourie's blog https://mikefourie.wordpress.com](https://mikefourie.wordpress.com)
