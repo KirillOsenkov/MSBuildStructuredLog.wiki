@@ -4,6 +4,9 @@
 
 #MSBuild Source Code
  * [https://github.com/Microsoft/MSBuild](https://github.com/Microsoft/MSBuild)
+ * Use [http://referencesource.microsoft.com](http://referencesource.microsoft.com) or [http://source.roslyn.io](http://source.roslyn.io) to browse Microsoft MSBuild targets. Examples:
+   * search for "[_FindDependencies MSBuildProperty](http://referencesource.microsoft.com/#q=_FindDependencies%20MSBuildProperty)"
+   * find targets [http://referencesource.microsoft.com/#MSBuildTarget=ResolveAssemblyReferences](http://referencesource.microsoft.com/#MSBuildTarget=ResolveAssemblyReferences)
 
 #Tips & Tricks
  * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
