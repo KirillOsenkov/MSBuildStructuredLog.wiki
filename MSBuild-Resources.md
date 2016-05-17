@@ -2,6 +2,9 @@
  * [https://msdn.microsoft.com/en-us/library/dd637714.aspx](https://msdn.microsoft.com/en-us/library/dd637714.aspx)
  * [MSBuild Reserved and Well-Known Properties](https://msdn.microsoft.com/en-us/library/ms164309.aspx)
 
+#MSBuild Source Code
+ * [https://github.com/Microsoft/MSBuild](https://github.com/Microsoft/MSBuild)
+
 #Tips & Tricks
  * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
 
