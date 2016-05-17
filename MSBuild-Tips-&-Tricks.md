@@ -11,3 +11,4 @@ Parallel build. Many people still don't know that they can significantly speed u
  * MSBUILDTARGETOUTPUTLOGGING - set this to enable printing all target outputs to the log.
  * MSBUILDLOGTASKINPUTS - log task inputs.
  * MSBUILDEMITSOLUTION - save the generated .proj file for the .sln that is used to build the solution.
+ * MSBUILDENABLEALLPROPERTYFUNCTIONS - enable additional property functions.
