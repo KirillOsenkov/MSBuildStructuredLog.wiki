@@ -1,6 +1,9 @@
 #Concepts
  * [https://msdn.microsoft.com/en-us/library/dd637714.aspx](https://msdn.microsoft.com/en-us/library/dd637714.aspx)
 
+#Tips & Tricks
+ * [MSBuild Tips and Tricks](MSBuild Tips and Tricks)
+
 #Tools
  * MSBuildExtensionPack
    * [http://www.msbuildextensionpack.com](http://www.msbuildextensionpack.com)
