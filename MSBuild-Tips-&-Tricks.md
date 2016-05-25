@@ -13,3 +13,11 @@ Parallel build. Many people still don't know that they can significantly speed u
  * MSBUILDEMITSOLUTION - save the generated .proj file for the .sln that is used to build the solution.
  * MSBUILDENABLEALLPROPERTYFUNCTIONS - enable [additional property functions](https://blogs.msdn.microsoft.com/visualstudio/2010/04/02/msbuild-property-functions).
  * MSBUILDLOGCODETASKFACTORYOUTPUT - dump generated code for task to a <GUID>.txt file in the TEMP directory
+
+#TreatAsLocalProperty
+If MSBuild.exe is passed properties on the command line, such as `/p:Platform=AnyCPU` then this value overrides whatever assignments you have to that property inside property groups. For instance, `<Platform>x86</Platform>` will be ignored. To make sure your local assignment to properties overrides whatever they pass on the command line, add the following at the top of your MSBuild project file:
+
+```
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" TreatAsLocalProperty="Platform">
+```
+This will make sure that your local assignments to the `Platform` property are respected. You can specify multiple properties in `TreatAsLocalProperty` separated by semicolon.
