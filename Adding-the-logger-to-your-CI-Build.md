@@ -6,5 +6,5 @@ Make sure the NuGet package https://www.nuget.org/packages/Microsoft.Build.Loggi
 Pass the logger .dll as argument to MSBuild.exe:
 
 ```
-msbuild solution.sln **/logger:StructuredLogger,StructuredLogger.dll;output.buildlog**
+msbuild solution.sln /logger:StructuredLogger,StructuredLogger.dll;output.buildlog
 ```
