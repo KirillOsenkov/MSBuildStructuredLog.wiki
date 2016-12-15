@@ -15,6 +15,7 @@ Disable node reuse (/nodeReuse:false). Don't leave MSBuild.exe processes hanging
  * MSBUILDLOGTASKINPUTS=1 - log task inputs (not needed if there are any diagnostic loggers already).
  * MSBUILDEMITSOLUTION=1 - save the generated .proj file for the .sln that is used to build the solution.
  * MSBUILDENABLEALLPROPERTYFUNCTIONS=1 - enable [additional property functions](https://blogs.msdn.microsoft.com/visualstudio/2010/04/02/msbuild-property-functions).
+ * MSBUILDLOGVERBOSERARSEARCHRESULTS=1 - in ResolveAssemblyReference task, log verbose search results.
  * MSBUILDLOGCODETASKFACTORYOUTPUT=1 - dump generated code for task to a <GUID>.txt file in the TEMP directory
  * MSBUILDDISABLENODEREUSE=1 - set this to not leave MSBuild processes behind (see /nr:false above, but the environment variable is useful to also set this for Visual Studio for example).
 
