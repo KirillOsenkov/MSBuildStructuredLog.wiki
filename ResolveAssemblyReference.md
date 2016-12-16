@@ -3,4 +3,4 @@ One of the most important tasks in the MSBuild toolset is `ResolveAssemblyRefere
 Additionally RAR determines a closure of all .dll/exe references recursively, and for each of them determines whether it should be copied to the build output directory or not. It doesn't do the actual copying (that is handled later, after the actual compile step), but it prepares an item list of files to copy.
 
 RAR is invoked from the `ResolveAssemblyReferences` target:
-
+![image](https://cloud.githubusercontent.com/assets/679326/21276536/ca861968-c386-11e6-9a06-a3d74532ed15.png)
