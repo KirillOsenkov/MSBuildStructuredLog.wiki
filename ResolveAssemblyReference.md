@@ -4,3 +4,11 @@ Additionally RAR determines a closure of all .dll/exe references recursively, an
 
 RAR is invoked from the `ResolveAssemblyReferences` target:
 ![image](https://cloud.githubusercontent.com/assets/679326/21276536/ca861968-c386-11e6-9a06-a3d74532ed15.png)
+
+If you notice the ordering, ResolveAssemblyReferences is happening before Compile, and CopyFilesToOutputDirectory happens after Compile (obviously).
+
+## Inputs
+RAR is very detailed about logging its inputs:
+![image](https://cloud.githubusercontent.com/assets/679326/21276697/76ea6830-c387-11e6-94f7-cd523c19064e.png)
+The Parameters node is standard for all tasks, but RAR logs its own set of information under Inputs (which is basically the same as under Parameters but structured differently). RAR logs this information in a method called LogInputs():
+https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/ResolveAssemblyReference.cs#L1249
