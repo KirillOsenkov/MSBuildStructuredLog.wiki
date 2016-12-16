@@ -97,14 +97,14 @@ RAR is just as rich at logging results as it is for inputs:
 
 Resolved assemblies are divided into two categories: Primary references and Dependencies. Primary references were specified explicitly as references of the project being built. Dependencies were inferred from references of references transitively.
 
-**Important note:** MSBuild reads assembly metadata to determine the references of a given assembly. When the C# compiler emits an assembly it only adds references to assemblies that are actually needed. So it may happen that when compiling a certain project the project may specify a unneeded reference that won't be baked into the assembly. It is OK to add references to project that are not needed; they are just ignored.
+**Important note:** RAR reads assembly metadata to determine the references of a given assembly. When the C# compiler emits an assembly it only adds references to assemblies that are actually needed. So it may happen that when compiling a certain project the project may specify a unneeded reference that won't be baked into the assembly. It is OK to add references to project that are not needed; they are just ignored.
 
 ## CopyLocal for dependencies
 
 References can also have the `CopyLocal` metadata or not. If the reference has `CopyLocal = true`, it will later be copied to the output directory by the `CopyFilesToOutputDirectory` target. In this example, DataFlow is CopyLocal while Immutable is not:
 ![image](https://cloud.githubusercontent.com/assets/679326/21277638/3dde6d16-c38c-11e6-8997-547ab51152aa.png)
 
-If the CopyLocal metadata is missing entirely, it is assumed to be true by default. So MSBuild by default tries to copy dependencies to output unless it finds a reason not to. MSBuild is quite detailed about the reasons why it chose a particular reference to be CopyLocal or not.
+If the CopyLocal metadata is missing entirely, it is assumed to be true by default. So RAR by default tries to copy dependencies to output unless it finds a reason not to. RAR is quite detailed about the reasons why it chose a particular reference to be CopyLocal or not.
 
 All possible reasons for CopyLocal decision are enumerated here:
 https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/CopyLocalState.cs
