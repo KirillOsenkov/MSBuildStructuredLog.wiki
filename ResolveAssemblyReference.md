@@ -26,4 +26,5 @@ http://source.roslyn.io/#MSBuildFiles/C/ProgramFiles(x86)/MSBuild/14.0/bin_/amd6
 `Assemblies` is just using the contents of the `Reference` MSBuild item at the moment when RAR is invoked for the project. All the metadata/assembly references, including your NuGet references, go here. Each reference has a rich set of metadata attached to it:
 ![image](https://cloud.githubusercontent.com/assets/679326/21276904/5ef66a3e-c388-11e6-8c6f-500169d9b79d.png)
 
-`AssemblyFiles` comes from `ResolveProjectReference` output item called `_ResolvedProjectReferencePaths'. `ResolveProjectReference` runs before RAR and it converts <ProjectReference> items to paths of built assemblies on disk. So the `AssemblyFiles` will contain the assemblies built by all referenced projects of the current project.
+`AssemblyFiles` comes from `ResolveProjectReference` output item called `_ResolvedProjectReferencePaths'. `ResolveProjectReference` runs before RAR and it converts <ProjectReference> items to paths of built assemblies on disk. So the `AssemblyFiles` will contain the assemblies built by all referenced projects of the current project:
+![image](https://cloud.githubusercontent.com/assets/679326/21276978/e67ee99a-c388-11e6-9796-33e75caa2dc6.png)
