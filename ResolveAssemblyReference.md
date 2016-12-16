@@ -81,6 +81,15 @@ Line 2284: LogResults();
 ...
 ```
 
+Very simplified, the way it works is it takes the input list of assemblies (both from metadata and project references), retrieves the list of references for each assembly it processes (by reading metadata) and builds a transitive closure of all referenced assemblies, and resolves them from various locations (including the GAC, AssemblyFoldersEx, etc.).
+
+It builds a ReferenceTable:
+https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/ReferenceTable.cs
+
+Referenced assemblies are added to the closure iteratively until no more new references are added. Then the algorithm stops.
+
+Direct references that we started with are called Primary references. Indirect assemblies that were added to closure because of a transitive reference are called Dependency. Each indirect assembly remembers all the primary ("root") items that led to its inclusion and their corresponding metadata.
+
 ## Results
 
 RAR is just as rich at logging results as it is for inputs:
@@ -118,3 +127,8 @@ For now, MSBuildStructuredLog offers an enhancement. It adds Private metadata to
 
 This greatly simplifies investigations and tells you exactly which reference caused the dependency in question to be CopyLocal=false.
 
+## There was a conflict
+
+A common situation is MSBuild gives a warning about different versions of the same assembly being used by different references. The solution often involves adding a binding redirect to the app.config file. 
+
+A useful way to investigate these conflicts is to search in MSBuild Structured Log Viewer for "There was a conflict". It will show you detailed information about which references needed which versions of the assembly in question.
