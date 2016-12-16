@@ -113,9 +113,9 @@ It is useful to know these strings to be able to search for them in build logs.
 ## Private item metadata
 An important part of determining CopyLocal is the Private metadata on all primary references. Each reference (primary or dependency) has a list of all primary references (source items) that have contributed to that reference being added to the closure.
 
- 1. If none of the source items specify Private metadata, `CopyLocal` is set to `True (or not set, which defaults to True)
- 2. If any of the source items specify `Private=true`, `CopyLocal` is set to True
- 3. If none of the source assemblies specify `Private=true` and at least one specifies `Private=false`, `CopyLocal` is set to False
+ 1. If none of the source items specify `Private` metadata, `CopyLocal` is set to `True` (or not set, which defaults to `True`)
+ 2. If any of the source items specify `Private=true`, `CopyLocal` is set to `True`
+ 3. If none of the source assemblies specify `Private=true` and at least one specifies `Private=false`, `CopyLocal` is set to `False`
 
 ## Which reference set Private to false?
 
