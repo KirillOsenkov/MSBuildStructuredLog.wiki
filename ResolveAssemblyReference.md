@@ -99,7 +99,7 @@ Resolved assemblies are divided into two categories: Primary references and Depe
 
 **Important note:** RAR reads assembly metadata to determine the references of a given assembly. When the C# compiler emits an assembly it only adds references to assemblies that are actually needed. So it may happen that when compiling a certain project the project may specify a unneeded reference that won't be baked into the assembly. It is OK to add references to project that are not needed; they are just ignored.
 
-## CopyLocal for dependencies
+## CopyLocal item metadata
 
 References can also have the `CopyLocal` metadata or not. If the reference has `CopyLocal = true`, it will later be copied to the output directory by the `CopyFilesToOutputDirectory` target. In this example, DataFlow is CopyLocal while Immutable is not:
 ![image](https://cloud.githubusercontent.com/assets/679326/21277638/3dde6d16-c38c-11e6-8997-547ab51152aa.png)
@@ -110,7 +110,7 @@ All possible reasons for CopyLocal decision are enumerated here:
 https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/CopyLocalState.cs
 It is useful to know these strings to be able to search for them in build logs.
 
-## Private metadata
+## Private item metadata
 An important part of determining CopyLocal is the Private metadata on all primary references. Each reference (primary or dependency) has a list of all primary references (source items) that have contributed to that reference being added to the closure.
 
  1. If none of the source items specify Private metadata, `CopyLocal` is set to `True (or not set, which defaults to True)
