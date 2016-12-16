@@ -28,3 +28,47 @@ http://source.roslyn.io/#MSBuildFiles/C/ProgramFiles(x86)/MSBuild/14.0/bin_/amd6
 
 `AssemblyFiles` comes from `ResolveProjectReference` output item called `_ResolvedProjectReferencePaths'. `ResolveProjectReference` runs before RAR and it converts <ProjectReference> items to paths of built assemblies on disk. So the `AssemblyFiles` will contain the assemblies built by all referenced projects of the current project:
 ![image](https://cloud.githubusercontent.com/assets/679326/21276978/e67ee99a-c388-11e6-9796-33e75caa2dc6.png)
+
+Another useful input is the boolean FindDependencies parameter which takes its value from the `_FindDependencies` property:
+```
+FindDependencies="$(_FindDependencies)"
+```
+
+You can set this property to false in your build to turn off analyzing indirect dependency assemblies.
+
+## Execution
+
+The source code of the main Execute() method can be found in MSBuild source code on GitHub:
+https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/ResolveAssemblyReference.cs#L1877
+
+The algorithm simplified is:
+```
+...
+Line 1923: LogInputs();
+...
+// useful environment variable to set to crank up detailed search result logging
+Line 1930: _logVerboseSearchResults = Environment.GetEnvironmentVariable("MSBUILDLOGVERBOSERARSEARCHRESULTS") != null;
+...
+Line 2087: ReferenceTable dependencyTable = new ReferenceTable(...) // main data structure
+...
+Line 2052: ReadStateFile(); // read the cache file from the `obj` directory if present
+...
+Line 2182: dependencyTable.ComputeClosure(allRemappedAssemblies, _assemblyFiles, _assemblyNames, generalResolutionExceptions);
+...
+Line 2213: // Build the output tables.
+           dependencyTable.GetReferenceItems
+           (
+               out _resolvedFiles,
+               out _resolvedDependencyFiles,
+               out _relatedFiles,
+               out _satelliteFiles,
+               out _serializationAssemblyFiles,
+               out _scatterFiles,
+               out _copyLocalFiles
+           );
+...
+Line 2274: WriteStateFile(); // write the cache file to the `obj` directory
+...
+Line 2284: LogResults();
+...
+```
