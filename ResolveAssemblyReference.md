@@ -132,6 +132,16 @@ This greatly simplifies investigations and tells you exactly which reference cau
 Here's a special analyzer that was added to MSBuild Structured Log Viewer to add this information:
 https://github.com/KirillOsenkov/MSBuildStructuredLog/blob/65f57afb858280effd4b56c59ef8d78de861241d/src/StructuredLogViewer/Analyzers/ResolveAssemblyReferenceAnalyzer/CopyLocalAnalyzer.cs
 
+## GAC
+The Global Assembly Cache plays an important role in determining whether to copy references to output. This is unfortunate because the GAC contents is machine specific and this results in problems for reproducible builds (where the behavior differs on different machine dependent on machine state, such as the GAC).
+
+There were recent fixes made to RAR to alleviate the situation. You can control the behavior by these two new inputs to RAR:
+
+```
+    CopyLocalDependenciesWhenParentReferenceInGac="$(CopyLocalDependenciesWhenParentReferenceInGac)"
+    DoNotCopyLocalIfInGac="$(DoNotCopyLocalIfInGac)"
+```
+
 ## There was a conflict
 
 A common situation is MSBuild gives a warning about different versions of the same assembly being used by different references. The solution often involves adding a binding redirect to the app.config file. 
