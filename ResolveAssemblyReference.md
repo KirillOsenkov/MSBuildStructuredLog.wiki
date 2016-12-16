@@ -29,16 +29,16 @@ http://source.roslyn.io/#MSBuildFiles/C/ProgramFiles(x86)/MSBuild/14.0/bin_/amd6
 `AssemblyFiles` comes from `ResolveProjectReference` output item called `_ResolvedProjectReferencePaths'. `ResolveProjectReference` runs before RAR and it converts <ProjectReference> items to paths of built assemblies on disk. So the `AssemblyFiles` will contain the assemblies built by all referenced projects of the current project:
 ![image](https://cloud.githubusercontent.com/assets/679326/21276978/e67ee99a-c388-11e6-9796-33e75caa2dc6.png)
 
-Another useful input is the boolean FindDependencies parameter which takes its value from the `_FindDependencies` property:
+Another useful input is the boolean `FindDependencies` parameter which takes its value from the `_FindDependencies` property:
 ```
 FindDependencies="$(_FindDependencies)"
 ```
 
-You can set this property to false in your build to turn off analyzing indirect dependency assemblies.
+You can set this property to false in your build to turn off analyzing transitive dependency assemblies.
 
 ## Execution
 
-The source code of the main Execute() method can be found in MSBuild source code on GitHub:
+The source code of the main `Execute()` method can be found in MSBuild source code on GitHub:
 https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/ResolveAssemblyReference.cs#L1877
 
 The algorithm simplified is:
@@ -72,3 +72,41 @@ Line 2274: WriteStateFile(); // write the cache file to the `obj` directory
 Line 2284: LogResults();
 ...
 ```
+
+## Results
+
+RAR is just as rich at logging results as it is for inputs:
+![image](https://cloud.githubusercontent.com/assets/679326/21277329/ab52e9aa-c38a-11e6-9037-c98efbee0055.png)
+
+Resolved assemblies are divided into two categories: Primary references and Dependencies. Primary references were specified explicitly as references of the project being built. Dependencies were inferred from references of references transitively.
+
+## CopyLocal for dependencies
+
+References can also have the `CopyLocal` metadata or not. If the reference has `CopyLocal = true`, it will later be copied to the output directory by the `CopyFilesToOutputDirectory` target. In this example, DataFlow is CopyLocal while Immutable is not:
+![image](https://cloud.githubusercontent.com/assets/679326/21277638/3dde6d16-c38c-11e6-8997-547ab51152aa.png)
+
+If the CopyLocal metadata is missing entirely, it is assumed to be true by default. So MSBuild by default tries to copy dependencies to output unless it finds a reason not to. MSBuild is quite detailed about the reasons why it chose a particular reference to be CopyLocal or not.
+
+All possible reasons for CopyLocal decision are enumerated here:
+https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/CopyLocalState.cs
+It is useful to know these strings to be able to search for them in build logs.
+
+## Private metadata
+An important part of determining CopyLocal is the Private metadata on all primary references. Each reference (primary or dependency) has a list of all primary references (source items) that have contributed to that reference being added to the closure.
+
+ 1. If none of the source items specify Private metadata, `CopyLocal` is set to `True (or not set, which defaults to True)
+ 2. If any of the source items specify `Private=true`, `CopyLocal` is set to True
+ 3. If none of the source assemblies specify `Private=true` and at least one specifies `Private=false`, `CopyLocal` is set to False
+
+## Which reference set Private to false?
+
+The last point is often used reason for CopyLocal set to false:
+`This reference is not "CopyLocal" because at least one source item had "Private" set to "false" and no source items had "Private" set to "true".`
+
+Unfortunately MSBuild doesn't tell us _which_ reference has set Private to false. I've filed an issue on MSBuild to improve logging: https://github.com/Microsoft/msbuild/issues/1485
+
+For now, MSBuildStructuredLog offers an enhancement. It adds Private metadata to the items that had it specified above:
+![image](https://cloud.githubusercontent.com/assets/679326/21278154/733b5f80-c38e-11e6-9eda-ef213b0e233c.png)
+
+This greatly simplifies investigations and tells you exactly which reference caused the dependency in question to be CopyLocal=false.
+
