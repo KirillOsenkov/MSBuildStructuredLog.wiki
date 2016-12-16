@@ -10,5 +10,20 @@ If you notice the ordering, ResolveAssemblyReferences is happening before Compil
 ## Inputs
 RAR is very detailed about logging its inputs:
 ![image](https://cloud.githubusercontent.com/assets/679326/21276697/76ea6830-c387-11e6-94f7-cd523c19064e.png)
-The Parameters node is standard for all tasks, but RAR logs its own set of information under Inputs (which is basically the same as under Parameters but structured differently). RAR logs this information in a method called LogInputs():
+The Parameters node is standard for all tasks, but additionally RAR logs its own set of information under Inputs (which is basically the same as under Parameters but structured differently). RAR logs this information in a method called LogInputs():
 https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/ResolveAssemblyReference.cs#L1249
+
+The most important inputs are Assemblies and AssemblyFiles:
+
+```
+    <ResolveAssemblyReference
+        Assemblies="@(Reference)"
+        AssemblyFiles="@(_ResolvedProjectReferencePaths);@(_ExplicitReference)"
+```
+
+http://source.roslyn.io/#MSBuildFiles/C/ProgramFiles(x86)/MSBuild/14.0/bin_/amd64/Microsoft.Common.CurrentVersion.targets,1820
+
+`Assemblies` is just using the contents of the `Reference` MSBuild item at the moment when RAR is invoked for the project. All the metadata/assembly references, including your NuGet references, go here. Each reference has a rich set of metadata attached to it:
+![image](https://cloud.githubusercontent.com/assets/679326/21276904/5ef66a3e-c388-11e6-8c6f-500169d9b79d.png)
+
+`AssemblyFiles` comes from `ResolveProjectReference` output item called `_ResolvedProjectReferencePaths'. `ResolveProjectReference` runs before RAR and it converts <ProjectReference> items to paths of built assemblies on disk. So the `AssemblyFiles` will contain the assemblies built by all referenced projects of the current project.
