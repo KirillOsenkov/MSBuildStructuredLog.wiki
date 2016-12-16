@@ -117,6 +117,9 @@ An important part of determining CopyLocal is the Private metadata on all primar
  2. If any of the source items specify `Private=true`, `CopyLocal` is set to `True`
  3. If none of the source assemblies specify `Private=true` and at least one specifies `Private=false`, `CopyLocal` is set to `False`
 
+Here's the source code:
+https://github.com/Microsoft/msbuild/blob/xplat/src/XMakeTasks/AssemblyDependency/Reference.cs#L1243
+
 ## Which reference set Private to false?
 
 The last point is an often used reason for CopyLocal being set to false:
