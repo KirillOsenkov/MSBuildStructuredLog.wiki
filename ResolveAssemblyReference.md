@@ -119,7 +119,7 @@ An important part of determining CopyLocal is the Private metadata on all primar
 
 ## Which reference set Private to false?
 
-The last point is often used reason for CopyLocal set to false:
+The last point is an often used reason for CopyLocal being set to false:
 `This reference is not "CopyLocal" because at least one source item had "Private" set to "false" and no source items had "Private" set to "true".`
 
 Unfortunately MSBuild doesn't tell us _which_ reference has set Private to false. I've filed an issue on MSBuild to improve logging: https://github.com/Microsoft/msbuild/issues/1485
