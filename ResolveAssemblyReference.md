@@ -129,6 +129,9 @@ For now, MSBuildStructuredLog offers an enhancement. It adds Private metadata to
 
 This greatly simplifies investigations and tells you exactly which reference caused the dependency in question to be CopyLocal=false.
 
+Here's a special analyzer that was added to MSBuild Structured Log Viewer to add this information:
+https://github.com/KirillOsenkov/MSBuildStructuredLog/blob/65f57afb858280effd4b56c59ef8d78de861241d/src/StructuredLogViewer/Analyzers/ResolveAssemblyReferenceAnalyzer/CopyLocalAnalyzer.cs
+
 ## There was a conflict
 
 A common situation is MSBuild gives a warning about different versions of the same assembly being used by different references. The solution often involves adding a binding redirect to the app.config file. 
