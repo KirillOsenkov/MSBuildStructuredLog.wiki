@@ -18,6 +18,7 @@ Disable node reuse (/nodeReuse:false). Don't leave MSBuild.exe processes hanging
  * MSBUILDLOGVERBOSERARSEARCHRESULTS=1 - in ResolveAssemblyReference task, log verbose search results.
  * MSBUILDLOGCODETASKFACTORYOUTPUT=1 - dump generated code for task to a <GUID>.txt file in the TEMP directory
  * MSBUILDDISABLENODEREUSE=1 - set this to not leave MSBuild processes behind (see /nr:false above, but the environment variable is useful to also set this for Visual Studio for example).
+ * MSBUILDLOGASYNC=1 - enable asynchronous logging.
 
 #TreatAsLocalProperty
 If MSBuild.exe is passed properties on the command line, such as `/p:Platform=AnyCPU` then this value overrides whatever assignments you have to that property inside property groups. For instance, `<Platform>x86</Platform>` will be ignored. To make sure your local assignment to properties overrides whatever they pass on the command line, add the following at the top of your MSBuild project file:
