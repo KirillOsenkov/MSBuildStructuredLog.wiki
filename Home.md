@@ -1,6 +1,6 @@
  * [MSBuild Resources](MSBuild-Resources)
- * [MSBuild Tips & Tricks](MSBuild Tips & Tricks)
- * [Log Format](Log Format)
+ * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
+ * [Log Format](Log-Format)
  * [Adding the logger to your CI Build](Adding-the-logger-to-your-CI-Build)
  * [Double write detection](Double-write-detection)
  * [ResolveAssemblyReference](ResolveAssemblyReference)
