@@ -1,0 +1,1 @@
+[http://www.somsubhra.com/github-release-stats/?username=KirillOsenkov&repository=MSBuildStructuredLog](http://www.somsubhra.com/github-release-stats/?username=KirillOsenkov&repository=MSBuildStructuredLog)
