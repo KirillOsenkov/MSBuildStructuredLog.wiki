@@ -20,3 +20,6 @@ It will print the versions of all System.Net.Http.dll files in the repo, recursi
 
 # FusLogVw.exe tool (for runtime)
 Use the fuslogvw.exe tool (Fusion logger) to diagnose where assemblies are loaded from at runtime and which versions.
+
+# AssemblySearchPaths
+Pay attention to the value of the `AssemblySearchPaths` MSBuild property. It determines in what order RAR will look for your assembly and where.
