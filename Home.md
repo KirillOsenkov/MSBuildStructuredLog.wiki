@@ -4,3 +4,4 @@
  * [Adding the logger to your CI Build](Adding-the-logger-to-your-CI-Build)
  * [Double write detection](Double-write-detection)
  * [ResolveAssemblyReference](ResolveAssemblyReference)
+ * [Timing and Performance Data](Timing-and-performance-data)
