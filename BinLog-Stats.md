@@ -1,0 +1,17 @@
+```
+BuildMessageEventArgs 761423
+ProjectImportedEventArgs 68367
+TargetStartedEventArgs 23182
+TargetFinishedEventArgs 23182
+TargetSkippedEventArgs 21545
+TaskStartedEventArgs 15970
+TaskFinishedEventArgs 15970
+ProjectStartedEventArgs 10861
+ProjectFinishedEventArgs 10861
+BuildWarningEventArgs 1533
+ProjectEvaluationStartedEventArgs 645
+ProjectEvaluationFinishedEventArgs 645
+TaskCommandLineEventArgs 265
+BuildStartedEventArgs 1
+BuildFinishedEventArgs 1
+```
