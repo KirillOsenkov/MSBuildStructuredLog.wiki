@@ -15,3 +15,6 @@
 | ProjectEvaluationStartedEventArgs | 645 | 166,352 |
 | BuildStartedEventArgs | 1 | 1,184 |
 | BuildFinishedEventArgs | 1 | 30 |
+
+Top 1000 longest messages:
+https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
