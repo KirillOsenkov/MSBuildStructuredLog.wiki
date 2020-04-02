@@ -75,6 +75,29 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | Delete | 39 | 1 |
 | RemoveDir | 35 | 1 |
 
+| Task  | Total Parameters | Total size of parameters |
+| ------------- | ------------- | ------------- |
+| RemoveDuplicates | 1,108 | 37,463,627 |
+| Csc | 6,113 | 28,651,092 |
+| Hash | 456 | 24,640,329 |
+| ConvertToAbsolutePath | 737 | 21,264,746 |
+| ResolvePackageFileConflicts | 774 | 14,755,319 |
+| Copy | 4639 | 13,128,443 |
+| AssignProjectConfiguration | 1,946 | 10,211,044 |
+| ResolveAssemblyReference | 4,226 | 9,096,802 |
+| FindUnderPath | 2071 | 9,15,194 |
+| FilterLocalCopyReferences | 773 | 8,081,268 |
+| MSBuild | 9,117 | 7,079,759 |
+| GenerateDepsFile | 297 | 5,182,797 |
+| RestoreTask | 4 | 3,217,513 |
+| GenerateResource | 176 | 2,446,103 |
+| CreateCSharpManifestResourceName | 174 | 2,406,931 |
+| AssignCulture | 129 | 1,896,575 |
+| GetReferenceNearestTargetFrameworkTask | 522 | 1,888,831 |
+| JoinItems | 360 | 1,871,464 |
+| WriteLinesToFile | 1,687 | 1,299,584 |
+| AssignTargetPath | 1,387 | 1,157,625 |
+
 # ProjectStarted:
 
 | Size in bytes | Number of items (of all item types) | Number of properties |
