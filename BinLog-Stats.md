@@ -104,26 +104,26 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 
 | Task  | Total Output Items | Total size of output items |
 | ------------- | ------------- | ------------- |
-| ResolveAssemblyReference | 1169 | 79298354 |
-| MSBuild | 1049 | 32227943 |
-| ConvertToAbsolutePath | 196 | 20458527 |
-| Copy | 932 | 13938361 |
-| ResolvePackageFileConflicts | 432 | 13027479 |
-| RemoveDuplicates | 1108 | 9601216 |
-| ResolveNuGetPackageAssets | 333 | 9351340 |
-| MsBuild | 5 | 8610371 |
-| FilterLocalCopyReferences | 96 | 5555645 |
-| ResolvePackageAssets | 549 | 4309138 |
-| CreateCSharpManifestResourceName | 87 | 3133201 |
-| AssignTargetPath | 210 | 2474722 |
-| AssignCulture | 131 | 2169512 |
-| AssignProjectConfiguration | 364 | 1944464 |
-| GetReferenceNearestTargetFrameworkTask | 168 | 1926333 |
-| FindUnderPath | 407 | 1545529 |
-| GetRestoreProjectReferencesTask | 168 | 808816 |
-| StrongNamer.AddStrongName | 8 | 596933 |
-| CallTarget | 36 | 502661 |
-| FilterDeniedAssemblies | 15 | 260869 |
+| ResolveAssemblyReference | 1,169 | 79,298,354 |
+| MSBuild | 1,049 | 32,227,943 |
+| ConvertToAbsolutePath | 196 | 20,458,527 |
+| Copy | 932 | 13,938,361 |
+| ResolvePackageFileConflicts | 432 | 13,027,479 |
+| RemoveDuplicates | 1,108 | 9,601,216 |
+| ResolveNuGetPackageAssets | 333 | 9,351,340 |
+| MsBuild | 5 | 8,610,371 |
+| FilterLocalCopyReferences | 96 | 5,555,645 |
+| ResolvePackageAssets | 549 | 4,309,138 |
+| CreateCSharpManifestResourceName | 87 | 3,133,201 |
+| AssignTargetPath | 210 | 2,474,722 |
+| AssignCulture | 131 | 2,169,512 |
+| AssignProjectConfiguration | 364 | 1,944,464 |
+| GetReferenceNearestTargetFrameworkTask | 168 | 1,926,333 |
+| FindUnderPath | 407 | 1,545,529 |
+| GetRestoreProjectReferencesTask | 168 | 808,816 |
+| StrongNamer.AddStrongName | 8 | 596,933 |
+| CallTarget | 36 | 502,661 |
+| FilterDeniedAssemblies | 15 | 260,869 |
 
 # ProjectStarted:
 
