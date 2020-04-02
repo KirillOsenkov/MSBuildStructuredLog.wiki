@@ -23,8 +23,8 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 
 | Message kind  | Number of messages | Total size of messages in bytes |
 | ------------- | ------------- | ------------- |
-| Output Item | 8654 | 212345647 |
-| Task Parameter | 31810 | 211138523 |
-| Added Item | 69281 | 146901206 |
-| Misc | 649295 | 85219557 |
-| Removed Item | 2383 | 45966966 |
+| Output Item | 8,654 | 212,345,647 |
+| Task Parameter | 31,810 | 211,138,523 |
+| Added Item | 69,281 | 146,901,206 |
+| Misc | 649,295 | 85,219,557 |
+| Removed Item | 2,383 | 45,966,966 |
