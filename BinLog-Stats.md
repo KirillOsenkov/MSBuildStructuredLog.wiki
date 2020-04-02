@@ -100,6 +100,31 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | WriteLinesToFile | 1,687 | 1,299,584 |
 | AssignTargetPath | 1,387 | 1,157,625 |
 
+## Output Items by weight
+
+| Task  | Total Output Items | Total size of output items |
+| ------------- | ------------- | ------------- |
+| ResolveAssemblyReference | 1169 | 79298354 |
+| MSBuild | 1049 | 32227943 |
+| ConvertToAbsolutePath | 196 | 20458527 |
+| Copy | 932 | 13938361 |
+| ResolvePackageFileConflicts | 432 | 13027479 |
+| RemoveDuplicates | 1108 | 9601216 |
+| ResolveNuGetPackageAssets | 333 | 9351340 |
+| MsBuild | 5 | 8610371 |
+| FilterLocalCopyReferences | 96 | 5555645 |
+| ResolvePackageAssets | 549 | 4309138 |
+| CreateCSharpManifestResourceName | 87 | 3133201 |
+| AssignTargetPath | 210 | 2474722 |
+| AssignCulture | 131 | 2169512 |
+| AssignProjectConfiguration | 364 | 1944464 |
+| GetReferenceNearestTargetFrameworkTask | 168 | 1926333 |
+| FindUnderPath | 407 | 1545529 |
+| GetRestoreProjectReferencesTask | 168 | 808816 |
+| StrongNamer.AddStrongName | 8 | 596933 |
+| CallTarget | 36 | 502661 |
+| FilterDeniedAssemblies | 15 | 260869 |
+
 # ProjectStarted:
 
 | Size in bytes | Number of items (of all item types) | Number of properties |
