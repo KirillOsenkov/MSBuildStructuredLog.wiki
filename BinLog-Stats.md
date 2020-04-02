@@ -29,6 +29,56 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | Misc | 649,295 | 85,219,557 |
 | Removed Item | 2,383 | 45,966,966 |
 
+## Task Output Items by weight
+
+| Task  | Total Output Items | Total size of output items |
+| ------------- | ------------- | ------------- |
+| ResolveAssemblyReference | 1,169 | 79,298,354 |
+| MSBuild | 1,049 | 32,227,943 |
+| ConvertToAbsolutePath | 196 | 20,458,527 |
+| Copy | 932 | 13,938,361 |
+| ResolvePackageFileConflicts | 432 | 13,027,479 |
+| RemoveDuplicates | 1,108 | 9,601,216 |
+| ResolveNuGetPackageAssets | 333 | 9,351,340 |
+| MsBuild | 5 | 8,610,371 |
+| FilterLocalCopyReferences | 96 | 5,555,645 |
+| ResolvePackageAssets | 549 | 4,309,138 |
+| CreateCSharpManifestResourceName | 87 | 3,133,201 |
+| AssignTargetPath | 210 | 2,474,722 |
+| AssignCulture | 131 | 2,169,512 |
+| AssignProjectConfiguration | 364 | 1,944,464 |
+| GetReferenceNearestTargetFrameworkTask | 168 | 1,926,333 |
+| FindUnderPath | 407 | 1,545,529 |
+| GetRestoreProjectReferencesTask | 168 | 808,816 |
+| StrongNamer.AddStrongName | 8 | 596,933 |
+| CallTarget | 36 | 502,661 |
+| FilterDeniedAssemblies | 15 | 260,869 |
+
+## Task Parameters by weight
+
+| Task  | Total Parameters | Total size of parameters |
+| ------------- | ------------- | ------------- |
+| RemoveDuplicates | 1,108 | 37,463,627 |
+| Csc | 6,113 | 28,651,092 |
+| Hash | 456 | 24,640,329 |
+| ConvertToAbsolutePath | 737 | 21,264,746 |
+| ResolvePackageFileConflicts | 774 | 14,755,319 |
+| Copy | 4639 | 13,128,443 |
+| AssignProjectConfiguration | 1,946 | 10,211,044 |
+| ResolveAssemblyReference | 4,226 | 9,096,802 |
+| FindUnderPath | 2071 | 9,015,194 |
+| FilterLocalCopyReferences | 773 | 8,081,268 |
+| MSBuild | 9,117 | 7,079,759 |
+| GenerateDepsFile | 297 | 5,182,797 |
+| RestoreTask | 4 | 3,217,513 |
+| GenerateResource | 176 | 2,446,103 |
+| CreateCSharpManifestResourceName | 174 | 2,406,931 |
+| AssignCulture | 129 | 1,896,575 |
+| GetReferenceNearestTargetFrameworkTask | 522 | 1,888,831 |
+| JoinItems | 360 | 1,871,464 |
+| WriteLinesToFile | 1,687 | 1,299,584 |
+| AssignTargetPath | 1,387 | 1,157,625 |
+
 ## Messages directly under Task, by Task
 
 | Task  | Total length | Total number of messages |
@@ -74,56 +124,6 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | FindAppConfigFile | 176 | 6 |
 | Delete | 39 | 1 |
 | RemoveDir | 35 | 1 |
-
-## Task Parameters by weight
-
-| Task  | Total Parameters | Total size of parameters |
-| ------------- | ------------- | ------------- |
-| RemoveDuplicates | 1,108 | 37,463,627 |
-| Csc | 6,113 | 28,651,092 |
-| Hash | 456 | 24,640,329 |
-| ConvertToAbsolutePath | 737 | 21,264,746 |
-| ResolvePackageFileConflicts | 774 | 14,755,319 |
-| Copy | 4639 | 13,128,443 |
-| AssignProjectConfiguration | 1,946 | 10,211,044 |
-| ResolveAssemblyReference | 4,226 | 9,096,802 |
-| FindUnderPath | 2071 | 9,015,194 |
-| FilterLocalCopyReferences | 773 | 8,081,268 |
-| MSBuild | 9,117 | 7,079,759 |
-| GenerateDepsFile | 297 | 5,182,797 |
-| RestoreTask | 4 | 3,217,513 |
-| GenerateResource | 176 | 2,446,103 |
-| CreateCSharpManifestResourceName | 174 | 2,406,931 |
-| AssignCulture | 129 | 1,896,575 |
-| GetReferenceNearestTargetFrameworkTask | 522 | 1,888,831 |
-| JoinItems | 360 | 1,871,464 |
-| WriteLinesToFile | 1,687 | 1,299,584 |
-| AssignTargetPath | 1,387 | 1,157,625 |
-
-## Output Items by weight
-
-| Task  | Total Output Items | Total size of output items |
-| ------------- | ------------- | ------------- |
-| ResolveAssemblyReference | 1,169 | 79,298,354 |
-| MSBuild | 1,049 | 32,227,943 |
-| ConvertToAbsolutePath | 196 | 20,458,527 |
-| Copy | 932 | 13,938,361 |
-| ResolvePackageFileConflicts | 432 | 13,027,479 |
-| RemoveDuplicates | 1,108 | 9,601,216 |
-| ResolveNuGetPackageAssets | 333 | 9,351,340 |
-| MsBuild | 5 | 8,610,371 |
-| FilterLocalCopyReferences | 96 | 5,555,645 |
-| ResolvePackageAssets | 549 | 4,309,138 |
-| CreateCSharpManifestResourceName | 87 | 3,133,201 |
-| AssignTargetPath | 210 | 2,474,722 |
-| AssignCulture | 131 | 2,169,512 |
-| AssignProjectConfiguration | 364 | 1,944,464 |
-| GetReferenceNearestTargetFrameworkTask | 168 | 1,926,333 |
-| FindUnderPath | 407 | 1,545,529 |
-| GetRestoreProjectReferencesTask | 168 | 808,816 |
-| StrongNamer.AddStrongName | 8 | 596,933 |
-| CallTarget | 36 | 502,661 |
-| FilterDeniedAssemblies | 15 | 260,869 |
 
 # ProjectStarted:
 
