@@ -19,7 +19,7 @@
 Top 1000 longest messages:
 https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 
-## Messages:
+# Messages:
 
 | Message kind  | Number of messages | Total size of messages in bytes |
 | ------------- | ------------- | ------------- |
@@ -29,7 +29,53 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | Misc | 649,295 | 85,219,557 |
 | Removed Item | 2,383 | 45,966,966 |
 
-## ProjectStarted:
+## Messages directly under Task, by Task
+
+| Task  | Total length | Total number of messages |
+| ------------- | ------------- | ------------- |
+| RestoreTask | 9455585 | 89000 |
+| Csc | 2421662 | 24427 |
+| Copy | 2368335 | 9024 |
+| CreateCSharpManifestResourceName | 1791728 | 15893 |
+| Message | 1229102 | 1304 |
+| Unzip | 717165 | 3121 |
+| AssignCulture | 591580 | 7905 |
+| GetRestoreSettingsTask | 367636 | 3276 |
+| GetReferenceNearestTargetFrameworkTask | 313068 | 672 |
+| AssignProjectConfiguration | 291956 | 1987 |
+| GetRestoreDotnetCliToolsTask | 288202 | 994 |
+| ResolvePackageFileConflicts | 244347 | 558 |
+| GetRestoreProjectReferencesTask | 195377 | 792 |
+| StrongNamer.AddStrongName | 194162 | 683 |
+| MsBuild | 167689 | 2896 |
+| Exec | 149353 | 1243 |
+| GetRestoreProjectStyleTask | 139923 | 2891 |
+| FindUnderPath | 72561 | 980 |
+| GetProjectTargetFrameworksTask | 72482 | 1520 |
+| Fsc | 63634 | 12 |
+| GetRestorePackageReferencesTask | 46496 | 564 |
+| MakeDir | 39300 | 485 |
+| WarnForInvalidProjectsTask | 38304 | 2 |
+| GetRestoreFrameworkReferencesTask | 33736 | 564 |
+| GetRestorePackageDownloadsTask | 33172 | 564 |
+| GetRestoreSolutionProjectsTask | 19232 | 2 |
+| Touch | 19145 | 111 |
+| GenerateResource | 18635 | 150 |
+| GenerateBindingRedirects | 16432 | 118 |
+| DownloadNupkg | 14469 | 233 |
+| WriteCodeFragment | 12259 | 94 |
+| DetectSdkLocations | 4424 | 56 |
+| Nerdbank.GitVersioning.Tasks.SetCloudBuildVariables | 4402 | 62 |
+| GetRestoreProjectJsonPathTask | 2976 | 48 |
+| IBTool | 700 | 28 |
+| DownloadFile | 256 | 1 |
+| FilterDeniedAssemblies | 225 | 1 |
+| CreateFSharpManifestResourceName | 214 | 3 |
+| FindAppConfigFile | 176 | 6 |
+| Delete | 39 | 1 |
+| RemoveDir | 35 | 1 |
+
+# ProjectStarted:
 
 | Size in bytes | Number of items (of all item types) | Number of properties |
 | ------------- | ------------- | ------------- |
