@@ -87,7 +87,7 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | Copy | 4639 | 13,128,443 |
 | AssignProjectConfiguration | 1,946 | 10,211,044 |
 | ResolveAssemblyReference | 4,226 | 9,096,802 |
-| FindUnderPath | 2071 | 9,15,194 |
+| FindUnderPath | 2071 | 9,015,194 |
 | FilterLocalCopyReferences | 773 | 8,081,268 |
 | MSBuild | 9,117 | 7,079,759 |
 | GenerateDepsFile | 297 | 5,182,797 |
