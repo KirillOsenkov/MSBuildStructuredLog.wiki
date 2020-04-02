@@ -75,6 +75,8 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 | Delete | 39 | 1 |
 | RemoveDir | 35 | 1 |
 
+## Task Parameters by weight
+
 | Task  | Total Parameters | Total size of parameters |
 | ------------- | ------------- | ------------- |
 | RemoveDuplicates | 1,108 | 37,463,627 |
