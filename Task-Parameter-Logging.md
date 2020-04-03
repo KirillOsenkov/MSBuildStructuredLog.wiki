@@ -1,8 +1,8 @@
 ### WriteLinesToFile
- * Lines LogMetadata=false
+ * **Lines** LogMetadata=false
 
 ### FindUnderPath
- * Files LogMetadata=false
+ * **Files** LogMetadata=false
  * InPath LogMetadata=false
  * OutOfPath Log=false
 
