@@ -1,5 +1,7 @@
 A good example is the Hash task that only takes the ItemSpec into account, so it makes sense to not log item metadata, it's just noise, slows our builds down and inflates log sizes.
 
+See [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats) for more data on most expensive tasks and items.
+
 ### Hash
  * **ItemsToHash** LogItemMetadata=false
 
