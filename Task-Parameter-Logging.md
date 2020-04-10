@@ -2,21 +2,6 @@ A good example is the Hash task that only takes the ItemSpec into account, so it
 
 See [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats) for more data on most expensive tasks and items.
 
-### Hash
- * **ItemsToHash** LogItemMetadata=false
-
-### WriteLinesToFile
- * **Lines** LogItemMetadata=false
-
-### FindUnderPath
- * **Files** LogItemMetadata=false
- * **InPath** LogItemMetadata=false
- * **OutOfPath** Log=false
-
-### RemoveDuplicates
- * **Inputs** Log=false
- * **Filtered** LogItemMetadata=false
-
 ### ConvertToAbsolutePath
  * **Path** Log=false
  * **AbsolutePaths** LogItemMetadata=false
@@ -26,5 +11,20 @@ See [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/Bi
  * **DestinationFiles** LogItemMetadata=false
  * **CopiedFiles** LogItemMetadata=false
 
+### FindUnderPath
+ * **Files** LogItemMetadata=false
+ * **InPath** LogItemMetadata=false
+ * **OutOfPath** Log=false
+
 ### GenerateResource
  * **FilesWritten** LogItemMetadata=false
+
+### Hash
+ * **ItemsToHash** LogItemMetadata=false
+
+### RemoveDuplicates
+ * **Inputs** Log=false
+ * **Filtered** LogItemMetadata=false
+
+### WriteLinesToFile
+ * **Lines** LogItemMetadata=false
