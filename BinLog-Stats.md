@@ -6,6 +6,9 @@ https://gist.github.com/KirillOsenkov/1f643b7b4cf586dd4adf70c0b399ed24
 Output Items:
 https://gist.github.com/KirillOsenkov/f7e76c14009dd3dbda7702d3580cb5a8
 
+Sample RAR:
+https://gist.github.com/KirillOsenkov/8aa84151b92b3837dbd24227e834df58
+
 ## 140 MB binlog:
 (goes down to 130 MB):
 
