@@ -12,6 +12,8 @@ https://gist.github.com/KirillOsenkov/8aa84151b92b3837dbd24227e834df58
 Parameters count:
 https://gist.github.com/KirillOsenkov/a9499ad3ad91e1f71f3279453b51a77d
 
+![image](https://user-images.githubusercontent.com/679326/80671429-9fc0e800-8a5e-11ea-80f0-69fe128f2de4.png)
+
 ## 140 MB binlog:
 (goes down to 130 MB):
 
