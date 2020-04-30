@@ -14,6 +14,8 @@ https://gist.github.com/KirillOsenkov/a9499ad3ad91e1f71f3279453b51a77d
 
 ![image](https://user-images.githubusercontent.com/679326/80671429-9fc0e800-8a5e-11ea-80f0-69fe128f2de4.png)
 
+![image](https://user-images.githubusercontent.com/679326/80671720-96844b00-8a5f-11ea-8554-4d4b0b27daf4.png)
+
 ## 140 MB binlog:
 (goes down to 130 MB):
 
