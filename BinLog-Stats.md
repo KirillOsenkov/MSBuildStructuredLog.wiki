@@ -9,6 +9,9 @@ https://gist.github.com/KirillOsenkov/f7e76c14009dd3dbda7702d3580cb5a8
 Sample RAR:
 https://gist.github.com/KirillOsenkov/8aa84151b92b3837dbd24227e834df58
 
+Parameters count:
+https://gist.github.com/KirillOsenkov/a9499ad3ad91e1f71f3279453b51a77d
+
 ## 140 MB binlog:
 (goes down to 130 MB):
 
