@@ -3,6 +3,9 @@
 Parameters:
 https://gist.github.com/KirillOsenkov/1f643b7b4cf586dd4adf70c0b399ed24
 
+Output Items:
+https://gist.github.com/KirillOsenkov/f7e76c14009dd3dbda7702d3580cb5a8
+
 ## 140 MB binlog:
 (goes down to 130 MB):
 
