@@ -12,3 +12,6 @@ https://github.com/microsoft/msbuild/issues/4543
 
 Very high memory consumption during build (4GB) with binary log enabled
 https://github.com/microsoft/msbuild/issues/2168
+
+Binlog causes detailed summary messages output to console
+https://github.com/microsoft/msbuild/issues/4409
