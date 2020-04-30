@@ -1,3 +1,11 @@
+## 590 MB binlog:
+
+Parameters:
+https://gist.github.com/KirillOsenkov/1f643b7b4cf586dd4adf70c0b399ed24
+
+## 140 MB binlog:
+(goes down to 130 MB):
+
 | EventArgs  | Number of events | Total size of events in bytes |
 | ------------- | ------------- | ------------- |
 | BuildMessageEventArgs | 761,423 | 779,880,590 |
