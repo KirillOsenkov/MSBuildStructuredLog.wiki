@@ -1,3 +1,5 @@
+See related: [https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats]
+
 ```
 Roslyn build (no binlog): 10:07.453
 Roslyn build (-binaryLog): 10:01.515
