@@ -1,10 +1,4 @@
-See related: [https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats]
-
-```
-Roslyn build (no binlog): 10:07.453
-Roslyn build (-binaryLog): 10:01.515
-Roslyn build (-binaryLog, with https://github.com/microsoft/msbuild/pull/5268): 09:44.085
-```
+See related: [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats)
 
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
@@ -28,6 +22,14 @@ Set `MSBUILDTRUNCATETASKINPUTS` environment variable to 1 to truncate task input
 https://github.com/microsoft/msbuild/pull/5210/files#diff-5f4088c7b8512fa52f7faf88f89661f3R122
 
 ==========
+```
+Roslyn build (no binlog): 10:07.453
+Roslyn build (-binaryLog): 10:01.515
+Roslyn build (-binaryLog, with https://github.com/microsoft/msbuild/pull/5268): 09:44.085
+```
+
+==========
+
 ```
 old:
 1:38
