@@ -22,6 +22,9 @@ https://github.com/microsoft/msbuild/issues/4409
 Text log format doesn't distinguish between item metadata and new items
 https://github.com/microsoft/msbuild/issues/3966
 
+Set `MSBUILDTRUNCATETASKINPUTS` environment variable to 1 to truncate task inputs:
+https://github.com/microsoft/msbuild/pull/5210/files#diff-5f4088c7b8512fa52f7faf88f89661f3R122
+
 ==========
 ```
 old:
