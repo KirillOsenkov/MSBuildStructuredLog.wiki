@@ -21,3 +21,27 @@ https://github.com/microsoft/msbuild/issues/4409
 
 Text log format doesn't distinguish between item metadata and new items
 https://github.com/microsoft/msbuild/issues/3966
+
+==========
+```
+old:
+1:38
+1:29
+1:29
+1:24
+
+old no binlog:
+1:00
+
+new:
+1:25
+1:30
+1:20
+1:21
+
+new no binlog:
+1:07
+1:03
+```
+
+==========
