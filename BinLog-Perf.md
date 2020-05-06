@@ -3,6 +3,9 @@ See related: [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLo
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
 
+Investigate reducing logging for ProjectStarted:
+https://github.com/microsoft/msbuild/issues/5316
+
 Need to be able to control LogTaskInputs independently of Verbosity or /bl
 https://github.com/microsoft/msbuild/issues/5233
 
