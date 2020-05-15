@@ -1,5 +1,8 @@
 See related: [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats)
 
+Make BinaryLogger into a distributed/forwarding/node logger:
+https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
+
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
 
