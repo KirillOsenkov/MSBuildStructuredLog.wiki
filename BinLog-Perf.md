@@ -11,6 +11,8 @@ https://github.com/microsoft/msbuild/issues/2168
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
 
+https://github.com/dotnet/msbuild/issues/5211
+
 ## Log less
 
 Investigate reducing logging for ProjectStarted:
