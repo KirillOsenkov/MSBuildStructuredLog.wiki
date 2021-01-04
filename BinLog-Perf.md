@@ -11,6 +11,7 @@ https://github.com/microsoft/msbuild/issues/2168
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
 
+Reduce allocations in ItemGroupLoggingHelper.GetParameterText
 https://github.com/dotnet/msbuild/issues/5211
 
 ## Log less
