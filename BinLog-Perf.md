@@ -11,6 +11,9 @@ https://github.com/microsoft/msbuild/issues/2168
 Investigate Log Task Inputs performance
 https://github.com/microsoft/msbuild/issues/2200
 
+Add special BuildMessageEventArgs types for task inputs, outputs, add item and remove item
+https://github.com/dotnet/msbuild/issues/6007
+
 Reduce allocations in ItemGroupLoggingHelper.GetParameterText
 https://github.com/dotnet/msbuild/issues/5211
 
