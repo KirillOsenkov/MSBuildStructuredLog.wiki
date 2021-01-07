@@ -1,6 +1,6 @@
 See related:
-[Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats)
-[String Hashing](String-Hashing)
+ * [Binlog Stats](https://github.com/KirillOsenkov/MSBuildStructuredLog/wiki/BinLog-Stats)
+ * [String Hashing](String-Hashing)
 
 Make BinaryLogger into a distributed/forwarding/node logger:
 https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
