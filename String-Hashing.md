@@ -33,15 +33,17 @@ Results for the largest binlog:
 
 ```
 Strings: 2,744,490
-  Fnv1a64Fast   Collisions: 0 Elapsed: 00:00:11.4512528
-  xxHash64      Collisions: 0 Elapsed: 00:00:12.4725302
-  Fnv1a64       Collisions: 0 Elapsed: 00:00:20.6213482
-  Marvin        Collisions: 848 Elapsed: 00:00:10.1477506
-  xxHash32      Collisions: 913 Elapsed: 00:00:11.7118423
-  GetHashCode   Collisions: 880 Elapsed: 00:00:12.6015684
-  Fnv1a32Fast   Collisions: 836 Elapsed: 00:00:12.9828404
-  Fnv1a32       Collisions: 920 Elapsed: 00:00:14.3969376
-  djb2          Collisions: 943 Elapsed: 00:00:14.6716832
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:10.7489566
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:11.0249801
+  xxHash64        Collisions: 0               Elapsed: 00:00:11.5102876
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:12.8930213
+  Fnv1a32Fast     Collisions: 836             Elapsed: 00:00:08.2846016
+  xxHash32        Collisions: 913             Elapsed: 00:00:09.5995559
+  Murmur3-32      Collisions: 905             Elapsed: 00:00:09.6880563
+  djb2            Collisions: 943             Elapsed: 00:00:10.3829440
+  Fnv1a32         Collisions: 920             Elapsed: 00:00:11.8845191
+  GetHashCode     Collisions: 880             Elapsed: 00:00:12.1517814
+  Marvin          Collisions: 874             Elapsed: 00:00:12.7311613
 ```
 
 ## Faster FNV-1a
