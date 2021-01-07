@@ -86,200 +86,253 @@ roughly the collisions stayed on par but performance improved 2x.
 
 ```
 Strings: 5,755
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0026741
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0031527
-  djb2		Collisions: 0 Elapsed: 00:00:00.0057164
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0057362
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0063472
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0103995
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0112836
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0121214
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0130681
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0026576
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0032591
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0036303
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0045689
+  djb2            Collisions: 0               Elapsed: 00:00:00.0057463
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0061315
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0106836
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0108679
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0121878
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0131451
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0214134
+
 
 Strings: 8,978
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0014757
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0015259
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0016200
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0025707
-  djb2		Collisions: 0 Elapsed: 00:00:00.0036661
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0041440
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0047749
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0053239
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0056475
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0014915
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0016946
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0017028
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0018599
+  djb2            Collisions: 0               Elapsed: 00:00:00.0022298
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0022457
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0025141
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0042188
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0050270
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0051942
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0064653
 
-Strings: 5,767
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0033523
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0048384
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0073650
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0128889
-  djb2		Collisions: 0 Elapsed: 00:00:00.0138964
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0140239
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0140474
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0267951
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0268189
 
 Strings: 6,170
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0013467
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0014064
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0021564
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0022922
-  djb2		Collisions: 0 Elapsed: 00:00:00.0023367
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0025382
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0041534
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0041642
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0042534
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0010432
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0011453
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0015364
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0015985
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0018468
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0023387
+  djb2            Collisions: 0               Elapsed: 00:00:00.0023605
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0023911
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0025984
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0041617
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0041768
+
+
+Strings: 5,767
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0035053
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0046727
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0052897
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0074348
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0132039
+  djb2            Collisions: 0               Elapsed: 00:00:00.0140372
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0140615
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0141157
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0270089
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0271505
+  Murmur3-32      Collisions: 1               Elapsed: 00:00:00.0089661
+
 
 Strings: 10,577
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0042240
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0051933
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0070581
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0101968
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0130789
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0131046
-  djb2		Collisions: 0 Elapsed: 00:00:00.0132978
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0243679
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0276124
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0043155
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0055293
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0061946
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0073197
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0106193
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0132216
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0135098
+  djb2            Collisions: 0               Elapsed: 00:00:00.0136523
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0143501
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0250287
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0288256
+
 
 Strings: 13,144
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0069490
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0087925
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0098605
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0134604
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0171348
-  djb2		Collisions: 0 Elapsed: 00:00:00.0174824
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0176932
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0321770
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0352590
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0068207
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0073917
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0091019
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0091676
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0110823
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0167608
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0168389
+  djb2            Collisions: 0               Elapsed: 00:00:00.0171546
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0321957
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0352745
+  Marvin          Collisions: 1               Elapsed: 00:00:00.0129518
+
 
 Strings: 22,963
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0053455
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0066013
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0101986
-  djb2		Collisions: 0 Elapsed: 00:00:00.0106974
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0128123
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0132219
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0139921
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0178608
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0218732
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0052700
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0060257
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0061548
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0077195
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0099857
+  djb2            Collisions: 0               Elapsed: 00:00:00.0106575
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0122694
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0124988
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0132141
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0175389
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0216942
+
 
 Strings: 33,245
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.0085631
-  djb2		Collisions: 1 Elapsed: 00:00:00.0094651
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0124513
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.0126791
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.0141275
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.0148957
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0152184
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.0188528
-  Marvin	Collisions: 0 Elapsed: 00:00:00.0276599
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0055987
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.0083299
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0112533
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.0129992
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.0139026
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.0142404
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0143126
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0151984
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.0180864
+  Marvin          Collisions: 0               Elapsed: 00:00:00.0205346
+  djb2            Collisions: 1               Elapsed: 00:00:00.0092903
+
 
 Strings: 40,004
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0703521
-  xxHash32	Collisions: 0 Elapsed: 00:00:00.0835046
-  GetHashCode	Collisions: 0 Elapsed: 00:00:00.1443608
-  Marvin	Collisions: 0 Elapsed: 00:00:00.1970208
-  djb2		Collisions: 0 Elapsed: 00:00:00.2701778
-  Fnv1a32Fast	Collisions: 0 Elapsed: 00:00:00.2723283
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.2756372
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.5228534
-  Fnv1a32	Collisions: 0 Elapsed: 00:00:00.5255990
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0611167
+  xxHash32        Collisions: 0               Elapsed: 00:00:00.0808315
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.1196355
+  GetHashCode     Collisions: 0               Elapsed: 00:00:00.1333144
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.1646332
+  Marvin          Collisions: 0               Elapsed: 00:00:00.1926077
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.2671009
+  Fnv1a32Fast     Collisions: 0               Elapsed: 00:00:00.2682030
+  djb2            Collisions: 0               Elapsed: 00:00:00.2741916
+  Fnv1a32         Collisions: 0               Elapsed: 00:00:00.5120110
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.5264215
+
 
 Strings: 95,200
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.0591592
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.1143691
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:00.1989501
-  xxHash32	Collisions: 1 Elapsed: 00:00:00.0499008
-  GetHashCode	Collisions: 1 Elapsed: 00:00:00.0622880
-  Marvin	Collisions: 1 Elapsed: 00:00:00.0859473
-  Fnv1a32Fast	Collisions: 2 Elapsed: 00:00:00.1122614
-  djb2		Collisions: 2 Elapsed: 00:00:00.1145779
-  Fnv1a32	Collisions: 2 Elapsed: 00:00:00.2019418
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.0522342
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.0596649
+  Murmur3-32      Collisions: 0               Elapsed: 00:00:00.0954755
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.1185492
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.1993123
+  xxHash32        Collisions: 1               Elapsed: 00:00:00.0498529
+  GetHashCode     Collisions: 1               Elapsed: 00:00:00.0617051
+  Marvin          Collisions: 3               Elapsed: 00:00:00.0875014
+  Fnv1a32Fast     Collisions: 2               Elapsed: 00:00:00.1141006
+  djb2            Collisions: 2               Elapsed: 00:00:00.1203841
+  Fnv1a32         Collisions: 2               Elapsed: 00:00:00.2019409
 
-Strings: 220,177
-  xxHash64	Collisions: 0	Elapsed: 00:00:00.1688599
-  Fnv1a64Fast	Collisions: 0	Elapsed: 00:00:00.5063542
-  Fnv1a64	Collisions: 0	Elapsed: 00:00:00.9296767
-  xxHash32	Collisions: 1	Elapsed: 00:00:00.2017256
-  GetHashCode	Collisions: 8	Elapsed: 00:00:00.2838376
-  Marvin	Collisions: 6	Elapsed: 00:00:00.3951592
-  Fnv1a32Fast	Collisions: 4	Elapsed: 00:00:00.4974939
-  djb2		Collisions: 12	Elapsed: 00:00:00.5339619
-  Fnv1a32	Collisions: 4	Elapsed: 00:00:00.9415688
 
 Strings: 288,134
-  xxHash64	Collisions: 0	Elapsed: 00:00:00.1169812
-  Fnv1a64Fast	Collisions: 0	Elapsed: 00:00:00.2529665
-  Fnv1a64	Collisions: 0	Elapsed: 00:00:00.3995170
-  xxHash32	Collisions: 9	Elapsed: 00:00:00.1363369
-  GetHashCode	Collisions: 9	Elapsed: 00:00:00.1457226
-  Marvin	Collisions: 11	Elapsed: 00:00:00.1868881
-  djb2		Collisions: 17	Elapsed: 00:00:00.2395169
-  Fnv1a32Fast	Collisions: 9	Elapsed: 00:00:00.2443658
-  Fnv1a32	Collisions: 17	Elapsed: 00:00:00.4131953
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.1702985
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.1863770
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.2373387
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.3931002
+  xxHash32        Collisions: 9               Elapsed: 00:00:00.1286781
+  GetHashCode     Collisions: 9               Elapsed: 00:00:00.1491944
+  Murmur3-32      Collisions: 9               Elapsed: 00:00:00.1840540
+  Marvin          Collisions: 12              Elapsed: 00:00:00.2290242
+  djb2            Collisions: 17              Elapsed: 00:00:00.2416959
+  Fnv1a32Fast     Collisions: 9               Elapsed: 00:00:00.2426100
+  Fnv1a32         Collisions: 17              Elapsed: 00:00:00.3948087
+
+
+Strings: 220,177
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.1724258
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.2341446
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.5152870
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:00.9254929
+  xxHash32        Collisions: 1               Elapsed: 00:00:00.2250230
+  GetHashCode     Collisions: 8               Elapsed: 00:00:00.2954302
+  Murmur3-32      Collisions: 6               Elapsed: 00:00:00.3391128
+  Marvin          Collisions: 6               Elapsed: 00:00:00.4150414
+  djb2            Collisions: 12              Elapsed: 00:00:00.5085072
+  Fnv1a32Fast     Collisions: 4               Elapsed: 00:00:00.5168778
+  Fnv1a32         Collisions: 4               Elapsed: 00:00:00.9458197
+
 
 Strings: 302,685
-  xxHash64	Collisions: 0 Elapsed: 00:00:00.2654320
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:00.9521811
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:01.7610004
-  xxHash32	Collisions: 11 Elapsed: 00:00:00.4000200
-  GetHashCode	Collisions: 16 Elapsed: 00:00:00.5674189
-  Marvin	Collisions: 16 Elapsed: 00:00:00.7259080
-  djb2		Collisions: 9 Elapsed: 00:00:00.9613453
-  Fnv1a32Fast	Collisions: 15 Elapsed: 00:00:00.9699976
-  Fnv1a32	Collisions: 8 Elapsed: 00:00:01.7843502
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.2679292
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:00.4355118
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:00.9426571
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:01.7275618
+  xxHash32        Collisions: 11              Elapsed: 00:00:00.3675883
+  GetHashCode     Collisions: 16              Elapsed: 00:00:00.5649634
+  Murmur3-32      Collisions: 11              Elapsed: 00:00:00.5997929
+  Marvin          Collisions: 15              Elapsed: 00:00:00.6960864
+  djb2            Collisions: 9               Elapsed: 00:00:00.9451107
+  Fnv1a32Fast     Collisions: 15              Elapsed: 00:00:00.9599598
+  Fnv1a32         Collisions: 8               Elapsed: 00:00:01.7636629
+
 
 Strings: 681,346
-  xxHash64	Collisions: 0 Elapsed: 00:00:14.2564708
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:15.7363333
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:17.6527663
-  xxHash32	Collisions: 54 Elapsed: 00:00:13.1265490
-  Fnv1a32Fast	Collisions: 56 Elapsed: 00:00:16.1640268
-  djb2		Collisions: 57 Elapsed: 00:00:16.9421441
-  Marvin	Collisions: 50 Elapsed: 00:00:17.4443557
-  GetHashCode	Collisions: 54 Elapsed: 00:00:19.2028944
-  Fnv1a32	Collisions: 67 Elapsed: 00:00:20.4274275
+  xxHash64        Collisions: 0               Elapsed: 00:00:04.3879496
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:06.9035179
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:08.8463328
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:15.8771657
+  Marvin          Collisions: 71              Elapsed: 00:00:03.3497778
+  Murmur3-32      Collisions: 52              Elapsed: 00:00:06.7033923
+  djb2            Collisions: 57              Elapsed: 00:00:06.9822773
+  xxHash32        Collisions: 54              Elapsed: 00:00:07.6723920
+  Fnv1a32         Collisions: 67              Elapsed: 00:00:12.8489714
+  GetHashCode     Collisions: 54              Elapsed: 00:00:18.8672386
+  Fnv1a32Fast     Collisions: 56              Elapsed: 00:00:18.9755531
 
-Strings: 746,697
-  xxHash64	Collisions: 0 Elapsed: 00:00:01.0335703
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:03.0520370
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:05.7027973
-  xxHash32	Collisions: 61 Elapsed: 00:00:01.3509968
-  Marvin	Collisions: 74 Elapsed: 00:00:02.1738263
-  djb2		Collisions: 67 Elapsed: 00:00:02.8742604
-  Fnv1a32Fast	Collisions: 60 Elapsed: 00:00:03.8859331
-  Fnv1a32	Collisions: 71 Elapsed: 00:00:05.3893214
-  GetHashCode	Collisions: 67 Elapsed: 00:00:11.3145967
-
-Strings: 1,633,734
-  xxHash64	Collisions: 0 Elapsed: 00:00:01.4111786
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:06.9580604
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:13.3455648
-  xxHash32	Collisions: 308 Elapsed: 00:00:01.9220260
-  Marvin	Collisions: 323 Elapsed: 00:00:03.0514329
-  djb2		Collisions: 289 Elapsed: 00:00:03.3404543
-  Fnv1a32	Collisions: 330 Elapsed: 00:00:11.9088878
-  Fnv1a32Fast	Collisions: 312 Elapsed: 00:00:15.3062299
-  GetHashCode	Collisions: 324 Elapsed: 00:00:16.1924285
-
-Strings: 2,711,714
-  xxHash64	Collisions: 0 Elapsed: 00:00:07.9579064
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:08.2236800
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:20.7533625
-  Marvin	Collisions: 858 Elapsed: 00:00:05.8786134
-  xxHash32	Collisions: 845 Elapsed: 00:00:11.5977205
-  GetHashCode	Collisions: 817 Elapsed: 00:00:11.7662504
-  Fnv1a32Fast	Collisions: 888 Elapsed: 00:00:13.0753472
-  djb2		Collisions: 842 Elapsed: 00:00:14.4005871
-  Fnv1a32	Collisions: 859 Elapsed: 00:00:15.3333468
 
 Strings: 2,744,490
-  Fnv1a64Fast	Collisions: 0 Elapsed: 00:00:11.4512528
-  xxHash64	Collisions: 0 Elapsed: 00:00:12.4725302
-  Fnv1a64	Collisions: 0 Elapsed: 00:00:20.6213482
-  Marvin	Collisions: 848 Elapsed: 00:00:10.1477506
-  xxHash32	Collisions: 913 Elapsed: 00:00:11.7118423
-  GetHashCode	Collisions: 880 Elapsed: 00:00:12.6015684
-  Fnv1a32Fast	Collisions: 836 Elapsed: 00:00:12.9828404
-  Fnv1a32	Collisions: 920 Elapsed: 00:00:14.3969376
-  djb2		Collisions: 943 Elapsed: 00:00:14.6716832
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:10.7489566
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:11.0249801
+  xxHash64        Collisions: 0               Elapsed: 00:00:11.5102876
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:12.8930213
+  Fnv1a32Fast     Collisions: 836             Elapsed: 00:00:08.2846016
+  xxHash32        Collisions: 913             Elapsed: 00:00:09.5995559
+  Murmur3-32      Collisions: 905             Elapsed: 00:00:09.6880563
+  djb2            Collisions: 943             Elapsed: 00:00:10.3829440
+  Fnv1a32         Collisions: 920             Elapsed: 00:00:11.8845191
+  GetHashCode     Collisions: 880             Elapsed: 00:00:12.1517814
+  Marvin          Collisions: 874             Elapsed: 00:00:12.7311613
+
+
+Strings: 2,711,714
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:10.1355745
+  xxHash64        Collisions: 0               Elapsed: 00:00:11.5539888
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:12.1999304
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:13.8865074
+  Marvin          Collisions: 861             Elapsed: 00:00:10.0699179
+  Fnv1a32Fast     Collisions: 888             Elapsed: 00:00:11.0205952
+  GetHashCode     Collisions: 817             Elapsed: 00:00:11.0887121
+  xxHash32        Collisions: 845             Elapsed: 00:00:11.8177209
+  djb2            Collisions: 842             Elapsed: 00:00:12.3049021
+  Murmur3-32      Collisions: 855             Elapsed: 00:00:12.3816100
+  Fnv1a32         Collisions: 859             Elapsed: 00:00:14.2399122
+
+
+Strings: 746,697
+  xxHash64        Collisions: 0               Elapsed: 00:00:00.7954374
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:01.1594128
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:02.4248640
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:04.6697070
+  xxHash32        Collisions: 61              Elapsed: 00:00:01.2658189
+  Murmur3-32      Collisions: 74              Elapsed: 00:00:01.6817723
+  Marvin          Collisions: 69              Elapsed: 00:00:01.8497144
+  GetHashCode     Collisions: 67              Elapsed: 00:00:02.3598280
+  Fnv1a32Fast     Collisions: 60              Elapsed: 00:00:02.4199466
+  djb2            Collisions: 67              Elapsed: 00:00:02.5917555
+  Fnv1a32         Collisions: 71              Elapsed: 00:00:04.5650691
+
+
+Strings: 1,633,734
+  xxHash64        Collisions: 0               Elapsed: 00:00:01.7773656
+  Murmur3-128     Collisions: 0               Elapsed: 00:00:01.9570083
+  Fnv1a64Fast     Collisions: 0               Elapsed: 00:00:04.7777651
+  Fnv1a64         Collisions: 0               Elapsed: 00:00:05.8021424
+  xxHash32        Collisions: 308             Elapsed: 00:00:01.8537316
+  Murmur3-32      Collisions: 303             Elapsed: 00:00:02.4810003
+  Marvin          Collisions: 315             Elapsed: 00:00:02.7430470
+  djb2            Collisions: 289             Elapsed: 00:00:03.3194793
+  Fnv1a32         Collisions: 330             Elapsed: 00:00:06.1967731
+  Fnv1a32Fast     Collisions: 312             Elapsed: 00:00:12.0185989
+  GetHashCode     Collisions: 324             Elapsed: 00:00:16.0363182
 ```
