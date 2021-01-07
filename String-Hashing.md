@@ -6,6 +6,9 @@ I ran the tests on .NET Framework 64-bit. MSBuild is mostly 32-bit but I couldn'
 
 The binlog dataset is not publicly available, only the micro-benchmark is public.
 
+Spoiler alert: I'm going with FNV-1a 64-bit hash size and an "optimization":
+https://github.com/KirillOsenkov/Benchmarks/blob/9cf36b1bd72a6768b5cb4d3a7838571e88bd1e4b/Benchmarks/Tests/StringHash.Fnv.cs#L54-L72
+
 ### Links:
 
  * benchmarks and source code: https://github.com/KirillOsenkov/Benchmarks/blob/master/Benchmarks/Tests/StringHash.cs
