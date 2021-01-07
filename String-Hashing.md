@@ -4,6 +4,8 @@ Looking at deduplicating strings in an MSBuild binlog. Can't hold on to strings 
 
 I ran the tests on .NET Framework 64-bit. MSBuild is mostly 32-bit but I couldn't fit the large binlogs in a 32-bit process so had to run the test in 64-bit. The micro-benchmarks ran in .NET Framework 32-bit. You can run on .NET 5 and I'm sure you'll get different numbers but I needed this for MSBuild.
 
+The binlog dataset is not publicly available, only the micro-benchmark is public.
+
 ### Links:
 
  * benchmarks and source code: https://github.com/KirillOsenkov/Benchmarks/blob/master/Benchmarks/Tests/StringHash.cs
