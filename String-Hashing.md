@@ -27,7 +27,7 @@ Going with a 64-bit hash size.
 
 ## Perf
 
-The results vary heavily based on the binlog. xxHash (both 32-bit and 64-bit) stood out as a winner usually. FNV behaved well.
+The results vary heavily based on the binlog. xxHash32 and Marvin compete for the first place on large binlogs. FNV and others behaved well. I'd say xxHash is the overall winner in terms of perf.
 
 Results for the largest binlog:
 
