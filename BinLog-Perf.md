@@ -7,6 +7,8 @@ https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 
 ## Perf and memory
 
+Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
+
 Very high memory consumption during build (4GB) with binary log enabled
 https://github.com/microsoft/msbuild/issues/2168
 
