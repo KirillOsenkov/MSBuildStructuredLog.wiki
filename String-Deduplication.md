@@ -1,1 +1,0 @@
-Downside: reading binlog now requires all strings to be kept in memory, possible OOM when playing back large binlogs using 32-bit MSBuild
