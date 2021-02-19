@@ -173,5 +173,6 @@ https://gist.github.com/KirillOsenkov/952b0798a760450cc2ae3b5aed3778c3
 
 Items here include metadata.
 
-Top messages:
-![image](https://user-images.githubusercontent.com/679326/108469378-f6d9b880-723c-11eb-85b5-88b9c98bf02b.png)
+## Top messages:
+
+![image](https://user-images.githubusercontent.com/679326/108470819-5fc23000-723f-11eb-8039-6f64f01ca57a.png)
