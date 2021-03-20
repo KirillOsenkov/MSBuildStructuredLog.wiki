@@ -9,18 +9,6 @@ https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 
 Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
 
-Very high memory consumption during build (4GB) with binary log enabled
-https://github.com/microsoft/msbuild/issues/2168
-
-Investigate Log Task Inputs performance
-https://github.com/microsoft/msbuild/issues/2200
-
-Add special BuildMessageEventArgs types for task inputs, outputs, add item and remove item
-https://github.com/dotnet/msbuild/issues/6007
-
-Reduce allocations in ItemGroupLoggingHelper.GetParameterText
-https://github.com/dotnet/msbuild/issues/5211
-
 ## Log less
 
 Investigate reducing logging for ProjectStarted:
@@ -40,9 +28,6 @@ https://github.com/microsoft/msbuild/issues/4543
 
 Binlog causes detailed summary messages output to console
 https://github.com/microsoft/msbuild/issues/4409
-
-Text log format doesn't distinguish between item metadata and new items
-https://github.com/microsoft/msbuild/issues/3966
 
 ==========
 ```
