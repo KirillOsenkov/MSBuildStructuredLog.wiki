@@ -7,7 +7,14 @@ https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 
 ## Perf and memory
 
+Do not log task inputs/outputs when LogTaskInputs is set (RAR)
+https://github.com/dotnet/msbuild/issues/6305
+
 Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
+
+Scalar task parameters
+
+Output files & Input files for skipped targets
 
 ## Log less
 
