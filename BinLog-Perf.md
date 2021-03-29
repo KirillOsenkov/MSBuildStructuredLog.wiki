@@ -7,10 +7,18 @@ https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 
 ## Perf and memory
 
+Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
+Don't materialize LazyFormattedBuildEventArgs.Message in packet serializer and binary logger
+https://github.com/dotnet/msbuild/issues/6199
+
 Do not log task inputs/outputs when LogTaskInputs is set (RAR)
 https://github.com/dotnet/msbuild/issues/6305
 
-Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
+Consider deleting BuildEventArgs.ThreadId
+https://github.com/dotnet/msbuild/issues/6152
+
+Investigate getting rid of locker object on LazyFormattedBuildEventArgs
+https://github.com/dotnet/msbuild/issues/6002
 
 Scalar task parameters
 
