@@ -28,6 +28,8 @@ MSBuildAllProjects concatenated take up too much space
 
 DefaultItemExcludes reassignment takes up too much space
 
+`Encountered conflict between` message from `ResolvePackageFileConflicts` task
+
 ## Log less
 
 Investigate reducing logging for ProjectStarted:
