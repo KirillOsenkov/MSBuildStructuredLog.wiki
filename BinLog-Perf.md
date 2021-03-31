@@ -26,6 +26,8 @@ Output files & Input files for skipped targets
 
 MSBuildAllProjects concatenated take up too much space
 
+DefaultItemExcludes reassignment takes up too much space
+
 ## Log less
 
 Investigate reducing logging for ProjectStarted:
