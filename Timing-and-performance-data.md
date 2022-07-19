@@ -4,6 +4,9 @@ Append `$time` to the search query for tasks, targets or projects to sort the re
 
 ![image](https://user-images.githubusercontent.com/679326/71756960-7349e600-2e47-11ea-890f-ba738355f13b.png)
 
+You can also append `$start` and/or `$end` to show start or end times of results:
+![image](https://user-images.githubusercontent.com/679326/179848088-adfa3b3e-75fd-4479-8acf-eaf507f7c695.png)
+
 The log displays the top 10 most expensive tasks (total duration):
 
 ![image](https://user-images.githubusercontent.com/679326/71756980-8fe61e00-2e47-11ea-8da9-277a915af87c.png)
