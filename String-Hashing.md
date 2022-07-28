@@ -1,3 +1,11 @@
+# String hash functions used by MSBuild
+
+For MSBuild BinaryLogger we decided to go with this one, which is very good and super simple:
+https://github.com/dotnet/msbuild/blob/e1de0c476fac967bd1f1d4c17e5c8a70513cfdee/src/Build/Logging/BinaryLogger/BuildEventArgsWriter.cs#L1218-L1246
+
+Microsoft.NET.StringTools.dll (part of MSBuild) chose djb2:
+https://github.com/dotnet/msbuild/blob/e1de0c476fac967bd1f1d4c17e5c8a70513cfdee/src/StringTools/InternableString.cs#L310-L397
+
 # Evaluating non-cryptographic zero-allocation string hash functions
 
 Looking at deduplicating strings in an MSBuild binlog. Can't hold on to strings to catch collisions so need to rely on hash function not having collisions. Datasets include binlogs with up to 2.7 million strings. Different binlogs have different distributions on string sizes, so hash function behavior will be very different on similar-sized binlogs.
