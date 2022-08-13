@@ -21,6 +21,16 @@ It is published as a .NET global tool that you can install via
 
 It has examples such as save all files from the binlog, search the binlog from command-line and print results on the console, etc.
 
+Examples:
+print all errors:
+`binlogtool search msbuild.binlog $error`
+
+print all warnings:
+`binlogtool search msbuild.binlog $warning`
+
+print all tasks:
+`binlogtool search msbuild.binlog $task`
+
 ## AnalyzeBuild
 
 After you call ReadBuild you should call AnalyzeBuild, like here for example: https://github.com/KirillOsenkov/MSBuildStructuredLog/blob/ddea3ae1d287ad199cc08b2d7465ba12af57ebfd/src/BinlogTool/Search.cs#L53. It does a few things:
