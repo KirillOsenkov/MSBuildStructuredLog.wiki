@@ -12,6 +12,15 @@ ReadRecords is a lower-level API that provides you low-level access to the strea
 2. `BinaryLog.ReadBuild` (https://github.com/KirillOsenkov/MSBuildStructuredLog/blob/ddea3ae1d287ad199cc08b2d7465ba12af57ebfd/src/StructuredLogger/BinaryLog.cs#L28)
 ReadBuild is a higher level API that first reads the records and then composes a build tree, where projects contain other projects and targets, targets contain tasks, project evaluations contain properties and items, etc. This is the same tree data structure that is used by the MSBuild Structured Log Viewer. It does take longer to construct but provides a convenient overview of the build that you can search and query against.
 
+## BinlogTool
+See some practical examples of reading .binlog files in the BinlogTool project:
+https://github.com/KirillOsenkov/MSBuildStructuredLog/tree/main/src/BinlogTool
+
+It is published as a .NET global tool that you can install via 
+`dotnet tool install -g BinlogTool`
+
+It has examples such as save all files from the binlog, search the binlog from command-line and print results on the console, etc.
+
 ## AnalyzeBuild
 
 After you call ReadBuild you should call AnalyzeBuild, like here for example: https://github.com/KirillOsenkov/MSBuildStructuredLog/blob/ddea3ae1d287ad199cc08b2d7465ba12af57ebfd/src/BinlogTool/Search.cs#L53. It does a few things:
