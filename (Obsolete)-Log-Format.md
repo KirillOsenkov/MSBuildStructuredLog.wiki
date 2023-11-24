@@ -1,3 +1,5 @@
+# THIS ENTIRE PAGE IS OBSOLETE, ONLY LEFT FOR HISTORICAL REFERENCE
+
 Two formats are currently supported for saving logs: *.buildlog and *.xml. Depending on which file extension you pass to msbuild logger parameter the log will use that format. The UI supports both interchangeably.
 
 ## .xml
