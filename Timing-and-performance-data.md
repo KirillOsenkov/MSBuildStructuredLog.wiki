@@ -27,3 +27,5 @@ There's also a Tracing tab where time flows from left to right:
 
 Press SPACE or double-click on the Detailed Summary node to get the full text output of the MSBuild Detailed Summary log:
 ![image](https://user-images.githubusercontent.com/679326/71773563-ee78ce00-2f13-11ea-888d-03f6c0b200bf.png)
+
+You can specify `start<"2023-11-23 11:30:54.579"`, you can use `start` or `end` to filter for projects, targets and tasks that start or end before (`<`) or after (`>`) the given timestamp. The timestamp needs to be in quotes. You can get the timestamp by right-clicking a project, target or task and choosing "Show time and duration" from the context menu.
