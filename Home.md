@@ -1,3 +1,4 @@
+ * [Search Syntax](Search-Syntax)
  * [Viewer UI](Viewer-UI)
  * [MSBuild Resources](MSBuild-Resources)
  * [MSBuild Tips & Tricks](MSBuild-Tips-&-Tricks)
