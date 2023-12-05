@@ -1,6 +1,4 @@
-# Search syntax
-
-## `$copy` search (file copy map)
+# `$copy` search (file copy map)
 
 `$copy filename`: find all files copied during the build. You can specify a substring of a file name.
 
@@ -13,7 +11,7 @@ If the file was copied from a NuGet package it will show which NuGet package and
 
 If the file was copied because it was added to None or Content item with CopyToOutputDirectory Always or PreserveNewest, this will be shown as well.
 
-## `$nuget` search (project.assets.json)
+# `$nuget` search (project.assets.json)
 
 Search for NuGet packages (by name or version), dependencies (direct or transitive) and files coming from NuGet packages.
 
