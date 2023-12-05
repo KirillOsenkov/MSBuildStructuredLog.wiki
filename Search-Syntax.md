@@ -26,11 +26,11 @@ Search for NuGet packages (by name or version), dependencies (direct or transiti
 
 `$nuget project(MyProject.csproj) File.dll`: Search for a file coming from a NuGet package
 
-<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/9bd9eadf-c9c7-460a-8212-562d438bda7f" width="450" />
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/9bd9eadf-c9c7-460a-8212-562d438bda7f" width="447.5" />
 
 `$nuget project(.csproj) 13.0.3`: search for a specific version or version range
 
-<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/8e0e0dcf-170e-47cd-a3ec-b8191c2c8bb3" width="450" />
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/8e0e0dcf-170e-47cd-a3ec-b8191c2c8bb3" width="406" />
 
 Use project(.) or project(.csproj) to search all projects (slow).
 
