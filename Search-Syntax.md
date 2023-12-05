@@ -18,19 +18,19 @@ Search for NuGet packages (by name or version), dependencies (direct or transiti
 
 `$nuget project(MyProject.csproj)`: list MyProject.csproj dependencies
 
-![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/a159c51d-a3bb-492f-95e0-49233da45297)
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/a159c51d-a3bb-492f-95e0-49233da45297" width="450" />
 
 `$nuget project(MyProject.csproj) Package.Name`: search for `Package.Name` in both dependencies and resolved packages
 
-![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/c6e57127-2148-47b1-9e18-16a3db76d49c)
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/c6e57127-2148-47b1-9e18-16a3db76d49c" width="450" />
 
 `$nuget project(MyProject.csproj) File.dll`: Search for a file coming from a NuGet package
 
-![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/9bd9eadf-c9c7-460a-8212-562d438bda7f)
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/9bd9eadf-c9c7-460a-8212-562d438bda7f" width="450" />
 
 `$nuget project(.csproj) 13.0.3`: search for a specific version or version range
 
-![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/8e0e0dcf-170e-47cd-a3ec-b8191c2c8bb3)
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/8e0e0dcf-170e-47cd-a3ec-b8191c2c8bb3" width="450" />
 
 Use project(.) or project(.csproj) to search all projects (slow).
 
