@@ -22,7 +22,7 @@ Search for NuGet packages (by name or version), dependencies (direct or transiti
 
 `$nuget project(MyProject.csproj) Package.Name`: search for `Package.Name` in both dependencies and resolved packages
 
-<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/c6e57127-2148-47b1-9e18-16a3db76d49c" width="450" />
+<img src="https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/c6e57127-2148-47b1-9e18-16a3db76d49c" width="393.5" />
 
 `$nuget project(MyProject.csproj) File.dll`: Search for a file coming from a NuGet package
 
