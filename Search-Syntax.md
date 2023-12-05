@@ -7,7 +7,7 @@
 `$copy full\file\path`: see the copy operations involving the given file.
 
 If the file was copied from a NuGet package it will show which NuGet package and why the project depends on that package (via which chain of dependencies).
-![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/6e2c3133-60bd-4c4a-aa69-03ebbf908642)
+![image](https://github.com/KirillOsenkov/MSBuildStructuredLog/assets/679326/6e2c3133-60bd-4c4a-aa69-03ebbf908642 | width=450)
 
 If the file was copied because it was added to None or Content item with CopyToOutputDirectory Always or PreserveNewest, this will be shown as well.
 
