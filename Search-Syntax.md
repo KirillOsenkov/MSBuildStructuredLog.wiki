@@ -1,3 +1,20 @@
+# `under()`, `project()` and `notunder()`
+
+You can scope down search results to search only particular nodes or types of nodes.
+
+ * Add the `under(...)` clause to your query to filter the results that are only contained under nodes matching the inner query.
+ * Add the `project(...)` clause to filter results under a specific project (like under, but only matches the nearest parent project, not any of them)
+ * Add the `notunder(...)` clause to exclude results under a specific node.
+
+You can combine multiple `under`, `project` and `notunder` clauses, which will result in the union of all matching results.
+
+Examples:
+ * `$metadata name=CopyToOutputDirectory value=PreserveNewest under($item .txt under($additem None))` - searches for *.txt files included in the `None` item group with metadata CopyToOutputDirectory=PreserveNewest. Note how parentheses can include arbitrary nested queries, including nested `under()` clauses.
+ * `$csc under($project A) under($project B)` - finds all C# compiler task invocations under projects A and B. Results from multiple `under()` clauses are unified, so it's "in either A or B".
+ * `$rar under($1234)` - you can right-click on a project, target or task, and click on "Search in subtree" context menu item to search under that node specifically. It will add the `under()` clause to the search textbox, where $1234 is the node ID. Again, you can combine multiple nodes to search under each of them.
+ * `$csc project(A)` is a special kind of `under()` clause which only finds results where the nearest parent project node matches the nested query in parentheses. The difference between `under($project A)` and `project(A)` is that `under($project A)` will match any project named A even if it's not the first direct parent, so if project A builds project B, results from project B will be included. In contrast, `project(A)` will not match results under project B which itself is under project A.
+ * `$csc under(A) notunder(B) notunder(Evaluation)` matches all Csc tasks under project A which aren't under project B and not under the Evaluation node.
+
 # `$copy` search (file copy map)
 
 `$copy filename`: find all files copied during the build. You can specify a substring of a file name.
