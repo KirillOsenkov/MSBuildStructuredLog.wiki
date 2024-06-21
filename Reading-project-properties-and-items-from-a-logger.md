@@ -17,6 +17,8 @@ If Traits are not available for the logger source code, you can either read the 
 https://github.com/dotnet/msbuild/blob/f3d77bee4368de1f8c2d0819e4d85e22cba2dbda/src/Shared/Traits.cs#L187-L191
 or just always set it to true.
 
+To force opt into the new (better) behavior, you can set the `MSBUILDLOGPROPERTIESANDITEMSAFTEREVALUATION` environment variable.
+
 To summarize:
  1. try cast to `IEventSource4` and call `eventSource4.IncludeEvaluationPropertiesAndItems();` if available
  2. Subscribe to both `ProjectStarted` and `ProjectEvaluationFinished` (available from `StatusEventRaised`: https://github.com/dotnet/msbuild/blob/f3d77bee4368de1f8c2d0819e4d85e22cba2dbda/src/Framework/IEventSource.cs#L146), and check Properties and Items on both for null, and iterate if not null. A logger needs to handle Properties and Items being present on either `ProjectStartedEventArgs` or `ProjectEvaluationFinishedEventArgs`, and either one can be null depending on which mode MSBuild is operating in.
@@ -27,5 +29,8 @@ The benefits of properties and items being available on `ProjectEvaluationFinish
 There's an effort to move all the loggers to the new behavior. The way MSBuild 16.10 initially shipped, as long as any logger opts in, the behavior is turned on. However this broke some legacy loggers that haven't been updated yet. Here's an example issue: https://github.com/dotnet/msbuild/issues/6498
 
 We're changing it so the old behavior is preserved unless all loggers opt in.
+
 This is the PR:
 https://github.com/dotnet/msbuild/pull/6520
+
+There's a latest PR in progress (https://github.com/dotnet/msbuild/pull/10243) that flips the default to on if there are both loggers that support IEventSource4 and loggers that don't support it. Currently even if there's a single logger that doesn't support IEventSource4 the legacy behavior is used.
