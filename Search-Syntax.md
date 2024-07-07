@@ -52,3 +52,6 @@ Search for NuGet packages (by name or version), dependencies (direct or transiti
 Use project(.) or project(.csproj) to search all projects (slow).
 
 Right-click on a project and click "Search project.assets.json" to view NuGet dependencies.
+
+# `$target skipped=false` and `$target skipped=true`
+Add `skipped=false` to filter out skipped targets, `skipped=true` to only show skipped targets when searching for a target.
