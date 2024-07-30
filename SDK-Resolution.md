@@ -17,3 +17,6 @@ set PATH=C:\msbuild\.dotnet;%PATH%
 set DOTNET_INSTALL_DIR=C:\msbuild\.dotnet
 set DOTNET_MULTILEVEL_LOOKUP=0
 ```
+
+Pre-release:
+https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/Resolvers/Microsoft.DotNet.SdkResolver/VSSettings.cs#L23
