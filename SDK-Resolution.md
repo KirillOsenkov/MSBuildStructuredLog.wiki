@@ -27,3 +27,32 @@ https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/
  
 `MSBuildEnableWorkloadResolver`
  
+```
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverLoader.LoadResolverAssembly Line 246
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverLoader.LoadResolvers Line 272
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverLoader.LoadResolversFromManifest Line 259
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.CachingSdkResolverLoader.LoadResolversFromManifest Line 95
+	mscorlib	System.Collections.Concurrent.ConcurrentDictionary`2.GetOrAdd
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.CachingSdkResolverLoader.LoadResolversFromManifest Line 95
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverService.GetResolvers Line 301
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverService.ResolveSdkUsingResolversWithPatternsFirst Line 252
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverService.ResolveSdk Line 170
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.CachingSdkResolverService.ResolveSdk Line 67
+	mscorlib	System.Lazy`1.CreateValue
+	mscorlib	System.Lazy`1.LazyInitValue
+	mscorlib	System.Lazy`1.get_Value
+	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.CachingSdkResolverService.ResolveSdk Line 71
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.ExpandAndLoadImportsFromUnescapedImportExpressionConditioned Line 1788
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.ExpandAndLoadImports Line 1504
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.EvaluateImportElement Line 1386
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.PerformDepthFirstPass Line 910
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.Evaluate Line 653
+	Microsoft.Build	Microsoft.Build.Evaluation.Evaluator`4.Evaluate Line 339
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.ProjectImpl.Reevaluate Line 3737
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.ProjectImpl.ReevaluateIfNecessary Line 3690
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.ProjectImpl.ReevaluateIfNecessary Line 3673
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.ProjectImpl.ReevaluateIfNecessary Line 3306
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.ProjectImpl.Initialize Line 3809
+	Microsoft.Build	Microsoft.Build.Evaluation.Project..ctor Line 473
+	Microsoft.Build	Microsoft.Build.Evaluation.Project.FromFile Line 495
+```
