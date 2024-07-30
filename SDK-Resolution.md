@@ -6,6 +6,10 @@ https://github.com/dotnet/msbuild/pull/10282
 
 `DOTNET_MSBUILD_SDK_RESOLVER_ENABLE_LOG`
 
+`DOTNET_MSBUILD_SDK_RESOLVER_SDKS_DIR`: Overrides the .NET SDK directory.
+
+`DOTNET_MSBUILD_SDK_RESOLVER_SDKS_VER`: Overrides the .NET SDK version.
+
 ```
 set PATH=C:\msbuild\.dotnet;%PATH%
 set DOTNET_INSTALL_DIR=C:\msbuild\.dotnet
