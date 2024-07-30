@@ -62,3 +62,5 @@ C:\Program Files\Microsoft Visual Studio\2022\Preview\Common7\IDE\CommonExtensio
 
 C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Current\Bin\SdkResolvers\Microsoft.DotNet.MSBuildSdkResolver\Microsoft.DotNet.MSBuildSdkResolver.dll
 C:\Program Files\Microsoft Visual Studio\2022\Preview\MSBuild\Current\Bin\SdkResolvers\Microsoft.DotNet.MSBuildSdkResolver\Microsoft.DotNet.MSBuildSdkResolver.dll
+
+TryResolveSdkUsingSpecifiedResolvers
