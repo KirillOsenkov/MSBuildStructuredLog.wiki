@@ -1,0 +1,7 @@
+`DOTNET_MSBUILD_SDK_RESOLVER_CLI_DIR`
+
+```
+set PATH=C:\msbuild\.dotnet;%PATH%
+set DOTNET_INSTALL_DIR=C:\msbuild\.dotnet
+set DOTNET_MULTILEVEL_LOOKUP=0
+```
