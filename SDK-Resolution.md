@@ -1,5 +1,7 @@
 https://github.com/dotnet/sdk/issues/8254#issuecomment-859256628
 
+https://github.com/dotnet/msbuild/pull/10282
+
 `DOTNET_MSBUILD_SDK_RESOLVER_CLI_DIR`
 
 `DOTNET_MSBUILD_SDK_RESOLVER_ENABLE_LOG`
