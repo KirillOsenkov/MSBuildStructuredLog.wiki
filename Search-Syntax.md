@@ -55,11 +55,11 @@ Right-click on a project and click "Search project.assets.json" to view NuGet de
 
 # `$projectreference` search (project reference graph)
 
-Search for `$projectreference project(Source.csproj) Destination` will find all projects matching 'Destination' referenced by Source.csproj directly or indirectly. Search for just `$projectreference project(Source.csproj)` to show the transitive closure of all projects referenced by Source.csproj.
-
-If a single Source.csproj is found, this feature will also display all projects referencing it (the opposite direction). You can thus navigate the project reference graph in both directions.
-
 <img src="https://github.com/user-attachments/assets/95dfc9e4-08fb-43fd-9a94-e0d59d9e4f1b" width="320" />
+
+Search for `$projectreference project(structuredlogviewer.csproj) core` will find all projects matching 'core' referenced by StructuredLogViewer.csproj directly or indirectly. Search for just `$projectreference project(structuredlogviewer)` to show the transitive closure of all projects referenced by StructuredLogViewer.csproj.
+
+If a single StructuredLogViewer.csproj is found, this feature will also display all projects referencing it (the opposite direction). You can thus navigate the project reference graph in both directions.
 
 # `$target skipped=false` and `$target skipped=true`
 Add `skipped=false` to filter out skipped targets, `skipped=true` to only show skipped targets when searching for a target.
