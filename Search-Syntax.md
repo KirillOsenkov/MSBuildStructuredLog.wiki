@@ -63,5 +63,15 @@ If a single StructuredLogViewer.csproj is found, this feature will also display 
 
 You can double-click any project in the search results to view the references and referencing projects for that project. You can thus navigate the project reference graph in both directions.
 
+## `$project height=N`
+
+Finds projects of the given height/depth/tier. height=0 finds all projects with no references. height=1 finds projects who only reference projects of height 0. If you specify `height=max` it also displays what the max is.
+
+E.g.
+`$project height=0`
+`$project height=1`
+...
+`$project height=max`
+
 # `$target skipped=false` and `$target skipped=true`
 Add `skipped=false` to filter out skipped targets, `skipped=true` to only show skipped targets when searching for a target.
