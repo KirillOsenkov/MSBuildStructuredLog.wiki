@@ -5,6 +5,23 @@ See related:
 Make BinaryLogger into a distributed/forwarding/node logger:
 https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 
+# Stephen Toub's perf improvements
+
+Streams weren't overriding all default methods, resulting in bad defaults:
+https://github.com/dotutils/streamutils/pull/2
+
+Turn on Server GC for .NET 8:
+https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/819
+
+Remove some low-hanging fruits for allocations:
+https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/821
+
+  | Total opening time | Loading | Analyzing | Indexing | Reading files | Allocated (GB)
+-- | -- | -- | -- | -- | -- | --
+original net472 | 2:34 | 1:06 | 0:33 | 0:25 | 0:24 | 84.7
+latest net472 | 2:06 | 0:50 | 0:21 | 0:26 | 0:22 | 65
+latest net8.0 | 1:42 | 0:29 | 0:23 | 0:17 | 0:27 | 59
+
 ## Perf and memory
 
 Investigate not logging the Message for certain EventArgs types (since it is redundant and will be reconstructed when reading anyway)
@@ -82,22 +99,6 @@ new no binlog:
 
 ==========
 
-# Stephen Toub's perf improvements
-
-Streams weren't overriding all default methods, resulting in bad defaults:
-https://github.com/dotutils/streamutils/pull/2
-
-Turn on Server GC for .NET 8:
-https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/819
-
-Remove some low-hanging fruits for allocations:
-https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/821
-
-  | Total opening time | Loading | Analyzing | Indexing | Reading files | Allocated (GB)
--- | -- | -- | -- | -- | -- | --
-original net472 | 2:34 | 1:06 | 0:33 | 0:25 | 0:24 | 84.7
-latest net472 | 2:06 | 0:50 | 0:21 | 0:26 | 0:22 | 65
-latest net8.0 | 1:42 | 0:29 | 0:23 | 0:17 | 0:27 | 59
 
 
 
