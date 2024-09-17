@@ -8,13 +8,13 @@ https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/231
 # Stephen Toub's perf improvements
 
 Streams weren't overriding all default methods, resulting in bad defaults:
-https://github.com/dotutils/streamutils/pull/2
+ * https://github.com/dotutils/streamutils/pull/2
 
 Turn on Server GC for .NET 8:
-https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/819
+ * https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/819
 
 Remove some low-hanging fruits for allocations:
-https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/821
+ * https://github.com/KirillOsenkov/MSBuildStructuredLog/pull/821
 
   | Total opening time | Loading | Analyzing | Indexing | Reading files | Allocated (GB)
 -- | -- | -- | -- | -- | -- | --
