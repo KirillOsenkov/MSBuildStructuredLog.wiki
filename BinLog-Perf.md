@@ -81,3 +81,15 @@ new no binlog:
 ```
 
 ==========
+
+# Stephen Toub's perf improvements
+Original net472:
+Total opening time: 2:34.208, Loading: 1:06.236, Analyzing: 32.829 s, Indexing: 25.384 s, Reading files: 23.950 s, Allocated: 84,704,894,192 bytes, Nodes: 332,800,145, Strings: 2,772,853
+
+Latest net472:
+Total opening time: 2:06.274, Loading: 50.236 s, Analyzing: 21.163 s, Indexing: 26.882 s, Reading files: 22.091 s, Allocated: 65,062,790,168 bytes, Nodes: 332,800,145, Strings: 2,772,853
+
+Latest net8.0:
+Total opening time: 1:42.406, Loading: 29.107 s, Analyzing: 23.514 s, Indexing: 16.997 s, Reading files: 27.805 s, Allocated: 59,156,102,912 bytes, Nodes: 332,800,145, Strings: 2,772,853
+
+
