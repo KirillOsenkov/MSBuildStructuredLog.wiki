@@ -1,10 +1,40 @@
-# `under()`, `project()` and `notunder()`
+Search for multiple words separated by space (space means AND). Enclose multiple words in double-quotes "" to search for the exact phrase. A single word in quotes means exact match (turns off substring search).
+
+Use syntax like `$property Prop` to narrow results down by item kind. Supported kinds: 
+
+ * `$project`
+ * `$projectevaluation`
+ * `$target`
+ * `$task`
+ * `$error`
+ * `$warning`
+ * `$message`
+ * `$property`
+ * `$item`
+ * `$additem`
+ * `$removeitem`
+ * `$metadata`
+ * `$csc`
+ * `$rar`
+ * `$import`
+ * `$noimport`
+
+Add `name=Foo` to filter to properties and metadata where name equals or contains Foo.
+Add `value=Bar` to filter to properties and metadata where the value equals or contains Bar.
+Use quotes such as `name="exact"` to avoid substring search.
+
+# `under()`, `project()`, `notunder()` and `not()`
 
 You can scope down search results to search only particular nodes or types of nodes.
 
  * Add the `under(...)` clause to your query to filter the results that are only contained under nodes matching the inner query.
  * Add the `project(...)` clause to filter results under a specific project (like under, but only matches the nearest parent project, not any of them)
  * Add the `notunder(...)` clause to exclude results under a specific node.
+ * Add the `not(...)` clause to exclude results matching the subquery
+
+Examples:
+ * `$csc under($project Core)`
+ * `Copying file project(ProjectA.csproj)`
 
 You can combine multiple `under`, `project` and `notunder` clauses, which will result in the union of all matching results.
 
@@ -75,3 +105,9 @@ E.g.
 
 # `$target skipped=false` and `$target skipped=true`
 Add `skipped=false` to filter out skipped targets, `skipped=true` to only show skipped targets when searching for a target.
+
+# Time interval search
+
+Append `$time`, `$start` and/or `$end` to show times and/or durations and sort the results by start time or duration descending (for tasks, targets and projects).
+
+Use `start<"2023-11-23 14:30:54.579"`, `start>`, `end<`, or `end>` to filter events that start or end before or after a given timestamp. Timestamp needs to be in quotes.
