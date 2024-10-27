@@ -19,6 +19,8 @@ Use syntax like `$property Prop` to narrow results down by item kind. Supported 
  * `$import`
  * `$noimport`
 
+Use `$import foo.targets` to find where the foo.targets was imported. Use `$noimport bar.props` to see why bar.props was not imported.
+
 Add `name=Foo` to filter to properties and metadata where name equals or contains Foo.
 Add `value=Bar` to filter to properties and metadata where the value equals or contains Bar.
 Use quotes such as `name="exact"` to avoid substring search.
