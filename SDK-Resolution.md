@@ -67,7 +67,7 @@ TryResolveSdkUsingSpecifiedResolvers
 
 https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/Resolvers/Microsoft.DotNet.NativeWrapper/EnvironmentProvider.cs#L57
 
-'''
+```
 	Microsoft.DotNet.MSBuildSdkResolver	Microsoft.DotNet.NativeWrapper.NETCoreSdkResolverNativeWrapper.ResolveSdk Line 23
 	Microsoft.DotNet.MSBuildSdkResolver	Microsoft.DotNet.DotNetSdkResolver.NETCoreSdkResolver.ResolveNETCoreSdkDirectory Line 157
 	Microsoft.DotNet.MSBuildSdkResolver	Microsoft.DotNet.MSBuildSdkResolver.DotNetMSBuildSdkResolver.Resolve Line 122
@@ -75,6 +75,6 @@ https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/
 	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverService.ResolveSdkUsingResolversWithPatternsFirst Line 257
 	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.SdkResolverService.ResolveSdk Line 170
 	Microsoft.Build	Microsoft.Build.BackEnd.SdkResolution.CachingSdkResolverService.ResolveSdk Line 67
-'''
+```
 
 https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/Resolvers/Microsoft.DotNet.MSBuildSdkResolver/MSBuildSdkResolver.cs#L145
