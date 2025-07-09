@@ -80,3 +80,5 @@ https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/
 ```
 
 https://github.com/dotnet/sdk/blob/544299b1466f508b041c7355f24b3215b4628991/src/Resolvers/Microsoft.DotNet.MSBuildSdkResolver/MSBuildSdkResolver.cs#L145
+
+Azure Pipelines task sets performMultiLevelLookup false by default (should be true)
