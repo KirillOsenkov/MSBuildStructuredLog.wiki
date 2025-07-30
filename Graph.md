@@ -19,7 +19,7 @@ Within a layer, projects are ordered by in-degree (number of projects that refer
 
 ## Depth
 
-A project will be a deeper shade of blue if it has larger _depth_. Depth is defined similarly to height, but from the opposite end. Unreferenced projects have a depth of 0, and for a referenced project the depth is one bigger than the maximum depth of all projects referencing the given one. Projects with bigger depth will also have a slightly bigger rectangle.
+A project will be a deeper shade of blue if it has larger _depth_. Depth is defined similarly to height, but from the opposite end. Unreferenced projects have a depth of 0, and for a referenced project the depth is one bigger than the maximum depth of all referencing projects. Projects with bigger depth will also have a slightly bigger rectangle.
 
 Check the `Layer by depth` checkbox to order the layers by node depth. This way all unreferenced projects (depth = 0) will be in the bottom most layer.
 
