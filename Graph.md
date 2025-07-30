@@ -29,7 +29,7 @@ Within a layer, projects are ordered by in-degree (number of projects that refer
 
 ## Depth
 
-A project will be a deeper shade of blue if it has larger _depth_. Depth is defined similarly to height, but from the opposite end. Unreferenced projects have a depth of 0, and for a referenced project the depth is one bigger than the maximum depth of all referencing projects. Projects with bigger depth will also have a slightly bigger rectangle.
+A project will be a deeper shade of blue if it has larger _depth_. Depth is defined similarly to height, but from the opposite end. Unreferenced projects have a depth of 0, and for a referenced project the depth is one bigger than the maximum depth of all referencing projects. Projects with greater depth will also have a slightly taller rectangle.
 
 Check the `Layer by depth` checkbox to order the layers by node depth. This way all unreferenced projects (depth = 0) will be in the bottom most layer.
 
@@ -39,8 +39,8 @@ Some people have different mental models about whether more foundational layers 
 
 Some people may also prefer flipping the direction from vertical to horizontal, using the `Horizontal` checkbox.
 
-## Finding projects
-To find a project in a large graph, type the partial project file name into the textbox and click `Locate on canvas`. Once a project is selected, you can click `Go to search` to list the project's outgoing and incoming references using the `$projectreference` syntax described [here](Search-Syntax#projectreference-search-project-reference-graph).
+## Finding vertices
+To find a vertex in a large graph by name, type the partial name into the textbox and click `Locate on canvas`. Once a vertex is selected, you can click `Go to search` to list outgoing and incoming references using the syntax described [here](Search-Syntax#projectreference-search-project-reference-graph).
 
 ## Outgoing and incoming references
 
@@ -52,13 +52,13 @@ If there are too many references, check the `Hide transitive references` checkbo
 
 ## Connectedness and reachability
 
-Ctrl+Click any two projects to see whether one references the other, and if so, what are the possible paths from one to the other.
+Ctrl+Click any two vertices to see whether one references the other, and if so, what are the possible paths from one to the other.
 
 <img width="450" height="107" alt="image" src="https://github.com/user-attachments/assets/b92bbe06-b9c4-4fb3-97e9-ac53f9b681fc" />
 
 ## Dot syntax
 
-Click on `Show graph text` to get the Dot syntax for the current project reference graph:
+Click on `Show graph text` to get the Dot syntax for the current graph:
 
 ```
 digraph {
