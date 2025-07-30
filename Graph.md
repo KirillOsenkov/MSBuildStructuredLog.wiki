@@ -2,27 +2,6 @@ The viewer now includes a graph viewer control. You can use it to view the proje
 
 <img width="594" height="193" alt="image" src="https://github.com/user-attachments/assets/c68e1b43-45ec-4283-aed7-804e1c90968c" />
 
-You can also use `File` -> `Open Graph` to open directed graph files in .dot format. Click on `Show graph text` to get the Dot syntax for the graph:
-
-```
-digraph {
-  "StructuredLogger.Tests" -> "StructuredLogViewer.Core"
-  "StructuredLogger.Tests" -> StructuredLogger
-  "StructuredLogger.Utils" -> StructuredLogger
-  "StructuredLogViewer.Avalonia" -> "StructuredLogViewer.Core"
-  "StructuredLogViewer.Avalonia" -> StructuredLogger
-  "StructuredLogViewer.Core" -> StructuredLogger
-  BinlogTool -> "StructuredLogger.Utils"
-  BinlogTool -> StructuredLogger
-  StructuredLogViewer -> "StructuredLogger.Utils"
-  StructuredLogViewer -> "StructuredLogViewer.Core"
-  StructuredLogViewer -> StructuredLogger
-  StructuredLogViewer -> TaskRunner
-  TaskRunner -> "StructuredLogViewer.Core"
-  TaskRunner -> StructuredLogger
-}
-```
-
 ## Layers by height
 
 The projects are organized into horizontal layers by the _height_ of each node. A project's height is defined as follows:
@@ -46,13 +25,37 @@ Ctrl+Click any two projects to see whether one references the other, and if so, 
 
 <img width="450" height="107" alt="image" src="https://github.com/user-attachments/assets/b92bbe06-b9c4-4fb3-97e9-ac53f9b681fc" />
 
+## Dot syntax
+
+Click on `Show graph text` to get the Dot syntax for the current project reference graph:
+
+```
+digraph {
+  "StructuredLogger.Tests" -> "StructuredLogViewer.Core"
+  "StructuredLogger.Tests" -> StructuredLogger
+  "StructuredLogger.Utils" -> StructuredLogger
+  "StructuredLogViewer.Avalonia" -> "StructuredLogViewer.Core"
+  "StructuredLogViewer.Avalonia" -> StructuredLogger
+  "StructuredLogViewer.Core" -> StructuredLogger
+  BinlogTool -> "StructuredLogger.Utils"
+  BinlogTool -> StructuredLogger
+  StructuredLogViewer -> "StructuredLogger.Utils"
+  StructuredLogViewer -> "StructuredLogViewer.Core"
+  StructuredLogViewer -> StructuredLogger
+  StructuredLogViewer -> TaskRunner
+  TaskRunner -> "StructuredLogViewer.Core"
+  TaskRunner -> StructuredLogger
+}
+```
+
 ## Viewing arbitrary graphs in .dot format
 
-You can also obtain a graph for a directory with .dll files by running the `refdump` .NET tool:
+You can use `File` -> `Open Graph` to open arbitrary directed graph files in .dot format.
+
+As an example, you can obtain a graph for a directory with .dll files by running the `refdump` .NET tool:
 `dotnet tool update -g refdump`
 `refdump -g`
 which will output the assembly dependency graph to a file in the current directory. You can then open the .dot file using File -> Open Graph. It will display in a separate graph control that's not related to the build. The MSBuild Structured Log Viewer is opening directed graph files as a convenience.
 
 See also the Dependency Analyzer tool by Drew Noakes:
 https://github.com/drewnoakes/dependency-analyser
-
