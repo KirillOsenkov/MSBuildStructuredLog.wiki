@@ -23,7 +23,7 @@ digraph {
 }
 ```
 
-## Height
+## Layers by height
 
 The projects in the graph are organized into horizontal layers by height of each node. A project's height is defined as follows:
  * projects that don't have any references have the height 0
@@ -32,6 +32,8 @@ The projects in the graph are organized into horizontal layers by height of each
 A project can only reference projects from the layers above it. A project can't reference projects from the same layer or from the layers beneath it.
 
 Within a layer, projects are ordered by in-degree (number of projects that reference it) descending. Thus, more "popular" projects that are referenced more appear towards the left. The spine of the graph is along the left vertical edge (most popular projects in each layer).
+
+## Outgoing and incoming references
 
 Clicking on a project shows all outgoing references (above) and all incoming references (below). If there are too many references, check the `Hide transitive references` checkbox to only show the [transitive reduction](https://en.wikipedia.org/wiki/Transitive_reduction) of the graph. It doesn't change the graph connectedness (if two vertices were connected, they will still be connected, albeit indirectly).
 
