@@ -37,14 +37,19 @@ Within a layer, projects are ordered by in-degree (number of projects that refer
 
 Clicking on a project shows all outgoing references (above) and all incoming references (below). If there are too many references, check the `Hide transitive references` checkbox to only show the [transitive reduction](https://en.wikipedia.org/wiki/Transitive_reduction) of the graph. It doesn't change the graph connectedness (if two vertices were connected, they will still be connected, albeit indirectly).
 
+## Connectedness and reachability
+
+Ctrl+Click any two projects to see whether one references the other, and if so, what are the possible paths from one to the other.
+
+<img width="450" height="107" alt="image" src="https://github.com/user-attachments/assets/b92bbe06-b9c4-4fb3-97e9-ac53f9b681fc" />
 
 ## Viewing arbitrary graphs in .dot format
 
-You can also obtain a graph for a directory with .dll files by running:
+You can also obtain a graph for a directory with .dll files by running the `refdump` .NET tool:
 `dotnet tool update -g refdump`
 `refdump -g`
-which will output the assembly dependency graph to a file in the current directory.
+which will output the assembly dependency graph to a file in the current directory. You can then open the .dot file using File -> Open Graph. It will display in a separate graph control that's not related to the build. The MSBuild Structured Log Viewer is opening directed graph files as a convenience.
 
-See also the Dependency Analyzer tool by Drew Noakes here:
+See also the Dependency Analyzer tool by Drew Noakes:
 https://github.com/drewnoakes/dependency-analyser
 
