@@ -1,4 +1,4 @@
-The viewer now includes a graph viewer control. You can use it to view the project reference graph:
+MSBuild Structured Log Viewer now includes a graph viewer control. You can use it to view the project reference graph:
 
 <img width="594" height="193" alt="image" src="https://github.com/user-attachments/assets/c68e1b43-45ec-4283-aed7-804e1c90968c" />
 
