@@ -2,7 +2,7 @@ The viewer now includes a graph viewer control. You can use it to view the proje
 
 <img width="594" height="193" alt="image" src="https://github.com/user-attachments/assets/c68e1b43-45ec-4283-aed7-804e1c90968c" />
 
-You can also use File -> Open Graph to open directed graph files in .dot format. Click on `Show graph text` to get the Dot syntax for the graph:
+You can also use `File` -> `Open Graph` to open directed graph files in .dot format. Click on `Show graph text` to get the Dot syntax for the graph:
 
 ```
 digraph {
@@ -25,9 +25,9 @@ digraph {
 
 ## Layers by height
 
-The projects in the graph are organized into horizontal layers by height of each node. A project's height is defined as follows:
- * projects that don't have any references have the height 0
- * if the maximum height of the project's reference is N, then the height of the project is N + 1
+The projects are organized into horizontal layers by the _height_ of each node. A project's height is defined as follows:
+ * projects that don't have any references have the height of 0
+ * if the maximum height of the project's reference is N, then the height of the project itself is N + 1
 
 A project can only reference projects from the layers above it. A project can't reference projects from the same layer or from the layers beneath it.
 
