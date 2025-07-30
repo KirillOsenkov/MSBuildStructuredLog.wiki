@@ -2,7 +2,7 @@ The viewer now includes a graph viewer control. You can use it to view the proje
 
 <img width="594" height="193" alt="image" src="https://github.com/user-attachments/assets/c68e1b43-45ec-4283-aed7-804e1c90968c" />
 
-You can also use File -> Open Graph to open directed graph files in .dot format. Click on the Show graph text to get the Dot syntax for the graph:
+You can also use File -> Open Graph to open directed graph files in .dot format. Click on `Show graph text` to get the Dot syntax for the graph:
 
 ```
 digraph {
@@ -32,6 +32,9 @@ The projects in the graph are organized into horizontal layers by height of each
 A project can only reference projects from the layers above it. A project can't reference projects from the same layer or from the layers beneath it.
 
 Within a layer, projects are ordered by in-degree (number of projects that reference it) descending. Thus, more "popular" projects that are referenced more appear towards the left. The spine of the graph is along the left vertical edge (most popular projects in each layer).
+
+## Finding projects
+To find a project in a large graph, type the partial project file name into the textbox and click `Locate on canvas`. Once a project is selected, you can click `Go to search` to list the project's outgoing and incoming references using the `$projectreference` syntax described [here](Search-Syntax#projectreference-search-project-reference-graph).
 
 ## Outgoing and incoming references
 
