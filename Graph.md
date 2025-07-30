@@ -12,7 +12,17 @@ A project can only reference projects from the layers above it. A project can't 
 
 Within a layer, projects are ordered by in-degree (number of projects that reference it) descending. Thus, more "popular" projects that are referenced more appear towards the left. The spine of the graph is along the left vertical edge (most popular projects in each layer).
 
+## Depth
+
 A project will be a deeper shade of blue if it has larger _depth_. Depth is defined similarly to height, but from the opposite end. Unreferenced projects have a depth of 0, and for a referenced project the depth is one bigger than the maximum depth of all projects referencing the given one. Projects with bigger depth will also have a slightly bigger rectangle.
+
+Check the `Layer by depth` checkbox to order the layers by node depth. This way all unreferenced projects (depth = 0) will be in the bottom most layer.
+
+## Top to bottom, left to right
+
+Some people have different mental models about whether more foundational layers are at the top or on the bottom. Use the `Invert` checkbox to flip the graph to the opposite end.
+
+Some people may also prefer flipping the direction from vertical to horizontal, using the `Horizontal` checkbox.
 
 ## Finding projects
 To find a project in a large graph, type the partial project file name into the textbox and click `Locate on canvas`. Once a project is selected, you can click `Go to search` to list the project's outgoing and incoming references using the `$projectreference` syntax described [here](Search-Syntax#projectreference-search-project-reference-graph).
