@@ -1,15 +1,25 @@
-MSBuild Structured Log Viewer now includes a graph viewer control. You can use it to view the project reference graph:
+MSBuild Structured Log Viewer now includes a graph viewer control.
+
+## Project Reference Graph
 
 <img width="881" height="198" alt="image" src="https://github.com/user-attachments/assets/bb9a7e81-2ce3-4b03-a9e7-31f10e7dda31" />
 
-Target graph for a given project evaluation:
+## Target Graph
+
+Right-click a project or evaluation and select Target Graph to view the target dependency graph for that project:
 <img width="864" height="333" alt="image" src="https://github.com/user-attachments/assets/d0eaf622-f45f-4b30-bcd2-4ce91dd29134" />
 
-as well as other kinds of graphs.
+## NuGet Graph
+
+Right-click a project or evaluation and select NuGet Graph to view the NuGet dependency graph for that project.
+
+Right-click the NuGet node at the root level and click NuGet Graph to view the NuGet dependency graph for the entire build.
 
 ## Layers by height
 
-The vertices are organized into horizontal layers by the _height_ of each vertex. A project's height is defined as follows:
+The vertices are organized into horizontal layers by the _height_ of each vertex.
+
+As an example, a project's height is defined as follows:
  * projects that don't have any references have the height of 0
  * if the maximum height of the project's reference is N, then the height of the project itself is N + 1
 
