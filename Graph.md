@@ -61,7 +61,7 @@ You can use `File` -> `Open Graph` to open arbitrary directed graph files in .do
 As an example, you can obtain a graph for a directory with .dll files by running the `refdump` .NET tool:
  * `dotnet tool update -g refdump`
  * `refdump -g`
-which will output the assembly dependency graph to a file in the current directory. You can then open the .dot file using File -> Open Graph. It will display in a separate graph control that's not related to the build. The MSBuild Structured Log Viewer is opening directed graph files as a convenience.
+which will output the assembly dependency graph to a file in the current directory. You can then open the graph file using File -> Open Graph. It will display in a separate graph control that's not related to the build. The MSBuild Structured Log Viewer is opening directed graph files as a convenience.
 
 See also the Dependency Analyzer tool by Drew Noakes:
 https://github.com/drewnoakes/dependency-analyser
