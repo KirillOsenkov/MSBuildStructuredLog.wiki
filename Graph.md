@@ -19,7 +19,11 @@ To find a project in a large graph, type the partial project file name into the 
 
 ## Outgoing and incoming references
 
-Clicking on a project shows all outgoing references (above) and all incoming references (below). If there are too many references, check the `Hide transitive references` checkbox to only show the [transitive reduction](https://en.wikipedia.org/wiki/Transitive_reduction) of the graph. It doesn't change the graph connectedness (if two vertices were connected, they will still be connected, albeit indirectly).
+Clicking on a project shows all outgoing references (above) and all incoming references (below).
+
+<img width="1024" height="260" alt="image" src="https://github.com/user-attachments/assets/c8aeac31-12c6-4bc9-81c2-6229fd8c2c98" />
+
+If there are too many references, check the `Hide transitive references` checkbox to only show the [transitive reduction](https://en.wikipedia.org/wiki/Transitive_reduction) of the graph. It doesn't change the graph connectedness (if two vertices were connected, they will still be connected, albeit indirectly).
 
 ## Connectedness and reachability
 
