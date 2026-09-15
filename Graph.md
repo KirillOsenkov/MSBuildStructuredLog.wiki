@@ -67,7 +67,7 @@ A vertex is gray if it's in-degree is 0 or 1 (less than two incoming edges). It 
 The more a vertex's depth, the more it is shaded in blue. Vertices that have the deepest trees under them are the most blue (and tend to be near the top).
 
 The larger a vertex's in-degree, the taller it is. Vertices with a lot of incoming edges are taller.
-Within each later, the tallest vertices are on the left, so the left edge is the "spine" of the graph.
+Within each layer, the tallest vertices are on the left, so the left edge is the "spine" of the graph.
 
 ## Dot syntax
 
