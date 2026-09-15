@@ -56,6 +56,16 @@ Ctrl+Click any two vertices to see whether one references the other, and if so, 
 
 <img width="450" height="107" alt="image" src="https://github.com/user-attachments/assets/b92bbe06-b9c4-4fb3-97e9-ac53f9b681fc" />
 
+## Color legend
+
+When a vertex is selected, outgoing edges are going up and point to purple vertices above.
+Incoming edges come from below and point from green vertices below.
+Edge colors are just gradients between the source vertex color and the destination vertex color.
+A vertex is gray if it's in-degree is 0 or 1 (less than two incoming edges). It is a heuristic for a "leaf" or "near leaf", possible unused or little used.
+The more a vertex's depth, the more it is shaded in blue. Vertices that have the deepest trees under them are the most blue (and tend to be near the top).
+The larger a vertex's in-degree, the taller it is. Vertices with a lot of incoming edges are taller.
+Within each later, the tallest vertices are on the left, so the left edge is the "spine" of the graph.
+
 ## Dot syntax
 
 Click on `Show graph text` to get the Dot syntax for the current graph:
